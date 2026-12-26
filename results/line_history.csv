@@ -1,0 +1,208 @@
+line,series,origin,own_family,non_family_share,relative_to_full_genome,non_family_homozygous,clustering,switch_ratio,heterozygosity,heterozygosity_at_segregating_SNPs,history,most_similar_history,probability,within_simulated_range,heterozygosity_relative_to_cross
+CKDHL164235,CK16,outside,C4,0.0824,0.2875,0.0333,0.8088,1.0195,0.1094,0.1429,unequal mixture,unequal mixture,1.0,True,
+CKDHL163681,CK16,outside,C8,0.0607,0.2315,0.0448,0.7039,1.0013,0.1492,0.2539,not resolved,unequal mixture,1.0,False,
+CKDHL164478,CK16,outside,C3,0.2452,0.833,0.0068,0.54,1.0102,0.3705,0.5462,unselfed cross or equal mixture,unselfed cross or equal mixture,0.825,True,
+CKDHL163506,CK16,outside,C5,0.0982,0.3275,0.072,1.1493,0.9515,0.1395,0.2172,unequal mixture,unequal mixture,1.0,True,
+CKDHL163603,CK16,outside,C9,0.0512,0.1798,0.0308,0.8356,0.9717,0.0823,0.1346,unequal mixture,unequal mixture,1.0,True,
+CKDHL163689,CK16,outside,C8,0.1259,0.4802,0.0576,3.1579,0.8381,0.2644,0.4318,backcross to own family,backcross to own family,0.85,True,
+CKDHL163863,CK16,outside,C7,0.1164,0.4199,0.0671,0.7919,0.9371,0.1366,0.1822,unequal mixture,unequal mixture,1.0,True,
+CKDHL163616,CK16,outside,C9,0.0945,0.3319,0.0333,4.3586,0.7925,0.214,0.4101,backcross to own family,backcross to own family,0.9625,True,
+CKDHL163587,CK16,outside,C9,0.2898,1.0178,0.0353,0.8438,0.9364,0.3346,0.4226,not resolved,unselfed cross or equal mixture,0.575,True,
+CKDHL163894,CK16,outside,C7,0.0617,0.2226,0.0633,1.0445,0.9103,0.1521,0.3057,not resolved,unequal mixture,1.0,False,
+CKDHL163738,CK16,outside,C8,0.3949,1.5062,0.0115,0.6088,0.8943,0.4969,0.6191,not resolved,unselfed cross or equal mixture,1.0,False,
+CKDHL164604,CK16,outside,C3,0.2969,1.0086,0.0449,0.7065,0.954,0.3429,0.4249,not resolved,unselfed cross or equal mixture,0.7375,True,
+CKDHL164571,CK16,outside,C3,0.1276,0.4335,0.0458,3.2097,0.7624,0.3346,0.6293,backcross to own family,backcross to own family,0.85,True,
+CKDHL164141,CK16,outside,C10,0.0712,0.2742,0.1538,0.8654,0.9464,0.0867,0.1165,unequal mixture,unequal mixture,1.0,True,
+CKDHL163761,CK16,outside,C8,0.2446,0.9327,0.0259,0.8268,0.9812,0.3128,0.3985,unequal mixture,unequal mixture,0.975,True,
+CKDHL163942,CK16,outside,C7,0.2742,0.9892,0.0342,0.5536,0.9547,0.307,0.3758,unequal mixture,unequal mixture,0.9625,True,
+CKDHL164202,CK16,outside,C4,0.2766,0.9646,0.0199,0.5851,0.9461,0.3245,0.3844,unequal mixture,unequal mixture,0.9125,True,
+CKDHL163973,CK16,outside,C7,0.1141,0.4115,0.0205,0.6267,1.0277,0.1816,0.2955,unequal mixture,unequal mixture,1.0,True,
+CKDHL164043,CK16,outside,C6,0.1716,0.6224,0.0141,1.7394,0.9534,0.2421,0.3519,unequal mixture,unequal mixture,0.975,True,
+CKDHL163558,CK16,outside,C5,0.1422,0.4743,0.0166,1.2106,1.0087,0.2029,0.3043,unequal mixture,unequal mixture,1.0,True,
+CKDHL164672,CK16,outside,C3,0.1393,0.4732,0.0599,2.0545,0.8271,0.1637,0.209,not resolved,"cross, one selfing",0.575,True,
+CKDHL163874,CK16,outside,C7,0.2359,0.8511,0.0099,0.7271,0.9253,0.3438,0.5236,not resolved,unselfed cross or equal mixture,0.7625,True,
+CKDHL163515,CK16,outside,C5,0.3189,1.0638,0.0419,0.8322,0.8978,0.3584,0.4432,unselfed cross or equal mixture,unselfed cross or equal mixture,0.9625,True,
+CKDHL164028,CK16,outside,C6,0.0782,0.2835,0.0722,0.8744,0.997,0.0833,0.0995,unequal mixture,unequal mixture,1.0,True,
+CKDHL164966,CK16,outside,C14,0.2537,0.8673,0.0098,1.1781,0.9345,0.3375,0.4596,not resolved,unselfed cross or equal mixture,0.6875,True,
+CKDHL164894,CK16,outside,C14,0.0769,0.2627,0.043,0.8609,1.0034,0.091,0.1158,unequal mixture,unequal mixture,1.0,True,
+CKDHL164910,CK16,outside,C14,0.0917,0.3136,0.0631,0.8742,0.9644,0.109,0.1415,unequal mixture,unequal mixture,1.0,True,
+CKDHL165766,CK16,outside,C30,0.261,0.9542,0.1306,1.5985,0.8814,0.2765,0.3457,"cross, one selfing","cross, one selfing",0.975,True,
+CKDHL164892,CK16,outside,C14,0.0901,0.3079,0.0183,2.5879,0.8228,0.1637,0.2702,not resolved,unequal mixture,0.6875,True,
+CKDHL165668,CK16,outside,C31,0.0805,0.3123,0.0233,2.2641,0.9183,0.2286,0.3892,not resolved,unequal mixture,0.775,True,
+CKDHL1704929,CK17,outside,C52,0.118,0.413,0.0379,3.6845,0.7879,0.2596,0.4323,backcross to own family,backcross to own family,0.9375,True,
+CKDHL1704962,CK17,outside,C52,0.0894,0.3129,0.49,2.6065,0.869,0.1196,0.2072,not resolved,"cross, two selfings",0.65,False,
+CKDHL1704968,CK17,outside,C52,0.0876,0.3066,0.0102,1.1101,1.0203,0.3061,0.5655,not resolved,unequal mixture,0.9,False,
+CKDHL1706457,CK17,outside,C19,0.0627,0.2448,0.3714,2.8948,0.8676,0.1467,0.1865,not resolved,"cross, two selfings",0.5375,False,
+CKDHL1708381,CK17,outside,C51,0.3153,1.0262,0.0317,0.547,0.9493,0.3709,0.4623,unselfed cross or equal mixture,unselfed cross or equal mixture,1.0,True,
+CKDHL1708400,CK17,outside,C51,0.0566,0.1841,0.0588,0.8734,0.9973,0.0649,0.0811,unequal mixture,unequal mixture,1.0,True,
+CKDHL1716364,CK17,outside,C44,0.1083,0.373,0.0152,0.6824,1.0057,0.2324,0.4137,not resolved,unequal mixture,1.0,False,
+CKDHL1716392,CK17,outside,C44,0.3273,1.1273,0.0401,0.8281,0.914,0.3642,0.4362,unselfed cross or equal mixture,unselfed cross or equal mixture,0.9625,True,
+CKDHL1716413,CK17,outside,C44,0.0911,0.3136,0.018,0.6274,0.9885,0.2455,0.4704,not resolved,unequal mixture,1.0,False,
+CKDHL1712808,CK17,outside,C17,0.2552,0.912,0.0605,1.2308,0.9033,0.3138,0.3983,not resolved,unequal mixture,0.6,True,
+CKDHL1712813,CK17,outside,C17,0.327,1.1684,0.1333,0.9785,0.8989,0.3661,0.4606,unselfed cross or equal mixture,unselfed cross or equal mixture,0.9375,True,
+CKDHL165105,CK16,outside,C13,0.1029,0.3544,0.1654,4.2325,0.7648,0.1608,0.272,"cross, one selfing","cross, one selfing",0.925,True,
+CKDHL166085,CK16,outside,C42,0.2099,0.6925,0.4695,2.3243,0.8662,0.1366,0.175,not resolved,"cross, two selfings",0.5375,True,
+CKDHL166096,CK16,outside,C42,0.1971,0.6502,0.0,0.9451,0.9358,0.3012,0.4602,unequal mixture,unequal mixture,0.9875,True,
+CKDHL166098,CK16,outside,C42,0.0601,0.1982,0.0133,1.4489,0.9717,0.0954,0.1506,unequal mixture,unequal mixture,1.0,True,
+CKDHL166101,CK16,outside,C42,0.1074,0.3542,0.0373,0.9994,0.9895,0.1327,0.1775,unequal mixture,unequal mixture,1.0,True,
+CKDHL166104,CK16,outside,C42,0.1154,0.3806,0.0139,0.9861,0.9133,0.3274,0.6536,not resolved,backcross to own family,0.6625,False,
+CKDHL166115,CK16,outside,C42,0.2059,0.6793,0.0195,0.9242,0.96,0.2731,0.3819,unequal mixture,unequal mixture,1.0,True,
+CKDHL166116,CK16,outside,C40,0.3537,1.1554,0.0568,0.752,0.9588,0.3918,0.4641,unselfed cross or equal mixture,unselfed cross or equal mixture,1.0,True,
+CZDHL154650,CZ15,outside,C37,0.2254,0.7171,0.0681,2.5481,0.8623,0.2707,0.3615,not resolved,"cross, one selfing",0.75,True,
+CZDHL154687,CZ15,outside,C37,0.0662,0.2108,0.0366,0.8755,0.9735,0.0906,0.1306,unequal mixture,unequal mixture,1.0,True,
+CZDHL154703,CZ15,outside,C37,0.1139,0.3624,0.0071,3.1117,0.8627,0.2673,0.4982,backcross to own family,backcross to own family,0.85,True,
+CZDHL155626,CZ15,outside,C50,0.2615,0.8131,0.1981,0.9531,0.8902,0.2508,0.3098,"cross, one selfing","cross, one selfing",0.975,True,
+CKDHL165099,CK16,outside,C13,0.0989,0.3404,0.0164,1.3236,0.9667,0.1768,0.2948,unequal mixture,unequal mixture,1.0,True,
+CKDHL164221,CK16,outside,C4,0.054,0.1885,0.1186,1.0835,1.0207,0.0586,0.0709,unequal mixture,unequal mixture,1.0,True,
+CKDHL164829,CK16,outside,C2,0.3319,1.0566,0.0333,0.5252,0.9514,0.3845,0.4685,unselfed cross or equal mixture,unselfed cross or equal mixture,1.0,True,
+CKDHL165068,CK16,outside,C13,0.4052,1.3952,0.026,0.3467,0.9281,0.4436,0.5162,not resolved,unselfed cross or equal mixture,1.0,False,
+CKDHL165144,CK16,outside,C11,0.2428,0.8111,0.0136,0.7216,0.9413,0.2862,0.3525,unequal mixture,unequal mixture,1.0,True,
+CKDHL165109,CK16,outside,C13,0.2237,0.7701,0.058,2.7991,0.771,0.3337,0.5162,backcross to own family,backcross to own family,0.8375,True,
+CKDHL165071,CK16,outside,C13,0.2836,0.9766,0.6371,1.8405,0.8337,0.1148,0.1324,not resolved,"cross, two selfings",0.7875,True,
+CZDHL150789,CZ15,outside,C21,0.0626,0.2082,0.0462,0.6146,0.9271,0.0789,0.0983,unequal mixture,unequal mixture,1.0,True,
+CZDHL150890,CZ15,outside,C21,0.3834,1.2749,0.3568,0.9531,0.9516,0.2576,0.2687,not resolved,"cross, one selfing",1.0,False,
+CZDHL150893,CZ15,outside,C21,0.1985,0.6599,0.2379,3.1242,0.7637,0.2407,0.3311,"cross, one selfing","cross, one selfing",0.9875,True,
+CZDHL150904,CZ15,outside,C21,0.2514,0.8361,0.3333,2.0482,0.8571,0.2116,0.2561,"cross, one selfing","cross, one selfing",0.9875,True,
+CZDHL150833,CZ15,outside,C21,0.3516,1.1692,0.1233,1.2302,0.8547,0.3496,0.3914,not resolved,unselfed cross or equal mixture,0.625,True,
+CZDHL150835,CZ15,outside,C21,0.2351,0.7816,0.0943,1.9518,0.8323,0.3027,0.3934,"cross, one selfing","cross, one selfing",0.8125,True,
+CZDHL150841,CZ15,outside,C21,0.2062,0.6855,0.1822,1.586,0.8818,0.1947,0.221,"cross, one selfing","cross, one selfing",0.925,True,
+CZDHL150845,CZ15,outside,C21,0.1426,0.4741,0.0068,2.3565,0.8069,0.2484,0.3564,backcross to own family,backcross to own family,0.825,True,
+CZDHL150860,CZ15,outside,C21,0.185,0.615,0.0365,3.0747,0.8541,0.1995,0.221,not resolved,"cross, one selfing",0.7625,True,
+CZDHL150866,CZ15,outside,C21,0.2688,0.8937,0.0717,1.4266,0.8752,0.3714,0.4946,unselfed cross or equal mixture,unselfed cross or equal mixture,0.925,True,
+CZDHL150796,CZ15,outside,C21,0.1821,0.6054,0.1481,3.0084,0.7048,0.215,0.2756,"cross, one selfing","cross, one selfing",0.9375,True,
+CZDHL150870,CZ15,outside,C21,0.2649,0.8809,0.0836,1.6407,0.8908,0.292,0.3418,"cross, one selfing","cross, one selfing",0.95,True,
+CZDHL153858,CZ15,outside,C20,0.2363,0.8236,0.0526,1.3666,0.9027,0.3259,0.4692,not resolved,unselfed cross or equal mixture,0.675,True,
+CZDHL154013,CZ15,outside,C20,0.2181,0.76,0.0266,2.0187,0.926,0.3031,0.4307,not resolved,unselfed cross or equal mixture,0.35,True,
+CZDHL154039,CZ15,outside,C20,0.1667,0.5808,0.1841,3.6044,0.7759,0.2107,0.3155,"cross, one selfing","cross, one selfing",0.975,True,
+CZDHL154817,CZ15,outside,C34,0.056,0.1874,0.0189,1.7664,0.9887,0.1632,0.2549,not resolved,unequal mixture,1.0,False,
+CZDHL154713,CZ15,outside,C34,0.3421,1.1459,0.179,0.9612,0.9142,0.3249,0.3623,"cross, one selfing","cross, one selfing",0.85,True,
+CZDHL154750,CZ15,outside,C34,0.188,0.6295,0.0056,1.0622,0.9255,0.3705,0.5259,not resolved,unselfed cross or equal mixture,0.4625,False,
+CZDHL155226,CZ15,outside,C15,0.2936,0.991,0.0472,1.3586,0.8716,0.4281,0.6448,not resolved,unselfed cross or equal mixture,1.0,False,
+CZDHL155229,CZ15,outside,C15,0.1737,0.5863,0.0235,1.0765,0.9044,0.3293,0.5626,not resolved,unselfed cross or equal mixture,0.375,False,
+CZDHL155238,CZ15,outside,C15,0.2626,0.8864,0.2391,1.864,0.8231,0.2402,0.2992,"cross, one selfing","cross, one selfing",1.0,True,
+CZDHL155239,CZ15,outside,C15,0.199,0.6717,0.3156,3.1251,0.75,0.1574,0.1883,"cross, one selfing","cross, one selfing",0.8,True,
+CZDHL155204,CZ15,outside,C15,0.2186,0.7377,0.6269,3.9588,0.7336,0.0857,0.0918,"cross, two selfings","cross, two selfings",0.975,True,
+CZDHL155256,CZ15,outside,C15,0.0701,0.2367,0.1163,0.9626,0.9889,0.0751,0.0942,unequal mixture,unequal mixture,1.0,True,
+CZDHL155257,CZ15,outside,C15,0.2814,0.9497,0.0174,0.6432,0.9549,0.3409,0.435,not resolved,unequal mixture,0.5125,True,
+CZDHL155270,CZ15,outside,C15,0.2684,0.9057,0.1641,1.3896,0.9165,0.2765,0.3528,"cross, one selfing","cross, one selfing",0.975,True,
+CZDHL140462,CZ14,outside,C54,0.3957,1.252,0.3201,1.1749,0.8619,0.3264,0.3649,not resolved,"cross, one selfing",0.825,False,
+CZDHL140466,CZ14,outside,C54,0.3739,1.1833,0.4484,1.171,0.8569,0.2271,0.2411,"cross, one selfing","cross, one selfing",0.9875,True,
+CZDHL140476,CZ14,outside,C54,0.3812,1.2062,0.3576,1.7258,0.7678,0.2571,0.2654,"cross, one selfing","cross, one selfing",0.9875,True,
+CZDHL140477,CZ14,outside,C54,0.3273,1.0368,0.7269,1.4329,0.8457,0.1066,0.1181,not resolved,"cross, two selfings",0.7375,True,
+CZDHL140484,CZ14,outside,C54,0.3788,1.1985,0.3822,1.7861,0.8396,0.2484,0.2581,"cross, one selfing","cross, one selfing",0.9875,True,
+CZDHL140489,CZ14,outside,C54,0.4475,1.4161,0.3127,1.4701,0.7547,0.3128,0.3163,not resolved,"cross, one selfing",0.8375,False,
+CZDHL140507,CZ14,outside,C54,0.2461,0.7787,0.1618,1.436,0.8545,0.2494,0.2783,"cross, one selfing","cross, one selfing",1.0,True,
+CZDHL140508,CZ14,outside,C54,0.2726,0.8626,0.1416,0.6034,0.944,0.3036,0.3503,not resolved,unequal mixture,0.675,True,
+CZDHL140539,CZ14,outside,C54,0.2702,0.855,0.3036,1.5322,0.8875,0.2276,0.254,"cross, one selfing","cross, one selfing",1.0,True,
+CZDHL154846,CZ15,outside,C35,0.1454,0.4638,0.3851,3.6256,0.7521,0.0973,0.1083,"cross, two selfings","cross, two selfings",0.875,True,
+CZDHL154947,CZ15,outside,C35,0.1714,0.5474,0.1366,2.4162,0.7474,0.1894,0.2465,"cross, one selfing","cross, one selfing",0.925,True,
+CZDHL154962,CZ15,outside,C35,0.2907,0.9276,0.3649,1.333,0.8389,0.2077,0.2396,"cross, one selfing","cross, one selfing",1.0,True,
+CZDHL154980,CZ15,outside,C35,0.2932,0.9356,0.0513,1.7672,0.8286,0.3908,0.5461,unselfed cross or equal mixture,unselfed cross or equal mixture,0.875,True,
+CZDHL154999,CZ15,outside,C35,0.1913,0.6104,0.0218,2.429,0.8107,0.3429,0.5576,not resolved,backcross to own family,0.7875,True,
+CZDHL154853,CZ15,outside,C35,0.2398,0.765,0.0627,2.1776,0.7643,0.3051,0.4159,not resolved,backcross to own family,0.6375,True,
+CZDHL155043,CZ15,outside,C35,0.2197,0.7011,0.7072,2.3537,0.8445,0.0702,0.0783,"cross, two selfings","cross, two selfings",0.9875,True,
+CZDHL154856,CZ15,outside,C35,0.4185,1.3355,0.1178,1.1546,0.8664,0.4199,0.4896,unselfed cross or equal mixture,unselfed cross or equal mixture,1.0,True,
+CZDHL155047,CZ15,outside,C35,0.1195,0.3812,0.049,4.0481,0.7642,0.2383,0.4101,backcross to own family,backcross to own family,0.95,True,
+CZDHL155068,CZ15,outside,C35,0.2105,0.6717,0.7778,2.5411,0.8306,0.0678,0.0968,"cross, two selfings","cross, two selfings",0.975,True,
+CZDHL155156,CZ15,outside,C35,0.2498,0.797,0.6555,2.523,0.7928,0.1133,0.1509,"cross, two selfings","cross, two selfings",0.8375,True,
+CZDHL155166,CZ15,outside,C35,0.1704,0.5438,0.049,2.9061,0.7889,0.278,0.4378,backcross to own family,backcross to own family,0.975,True,
+CZDHL154876,CZ15,outside,C35,0.0777,0.2479,0.0323,3.6286,0.7812,0.1932,0.356,backcross to own family,backcross to own family,0.8125,True,
+CZDHL154906,CZ15,outside,C35,0.1504,0.4798,0.0611,2.5137,0.84,0.245,0.3882,not resolved,backcross to own family,0.75,True,
+CZDHL154915,CZ15,outside,C35,0.1111,0.3545,0.0602,3.2988,0.8011,0.2228,0.3859,backcross to own family,backcross to own family,0.8625,True,
+CKDHL1906954,CK19,outside,C18,0.2749,0.8206,0.2969,1.4231,0.8117,0.2339,0.2773,"cross, one selfing","cross, one selfing",1.0,True,
+CKDHL1906983,CK19,outside,C18,0.2552,0.7618,0.1287,1.5303,0.8537,0.277,0.3353,"cross, one selfing","cross, one selfing",1.0,True,
+CKDHL1907008,CK19,outside,C18,0.2655,0.7926,0.0141,0.8517,0.9631,0.3201,0.3824,unequal mixture,unequal mixture,1.0,True,
+CKDHL1906945,CK19,outside,C18,0.0741,0.2212,0.1646,1.1956,0.9238,0.0964,0.1331,unequal mixture,unequal mixture,1.0,True,
+CKDHL1904064,CK19,outside,C43,0.2496,0.8263,0.1369,2.0863,0.8977,0.2508,0.3061,"cross, one selfing","cross, one selfing",1.0,True,
+CKDHL1907305,CK19,outside,C28,0.1051,0.3316,0.0394,0.9243,0.953,0.1254,0.1599,unequal mixture,unequal mixture,1.0,True,
+CKDHL1907355,CK19,outside,C28,0.053,0.1671,0.1094,1.0957,0.9808,0.0663,0.0933,unequal mixture,unequal mixture,1.0,True,
+CKDHL1801026,CK18,outside,C26,0.0663,0.2137,0.0641,1.1035,1.0031,0.1385,0.2399,not resolved,unequal mixture,1.0,False,
+CKDHL1801024,CK18,outside,C26,0.1011,0.326,0.0336,0.7241,1.0127,0.2257,0.3953,not resolved,unequal mixture,1.0,False,
+CKDHL1801050,CK18,outside,C26,0.1189,0.3836,0.0429,0.5607,0.9804,0.1545,0.2083,unequal mixture,unequal mixture,1.0,True,
+CKDHL190788,CK19,outside,C49,0.0687,0.2678,0.0172,1.8314,0.945,0.2697,0.4095,not resolved,unequal mixture,0.75,False,
+CKDHL1906270,CK19,outside,C19,0.2957,1.154,0.0485,0.9669,0.8572,0.4213,0.4731,unselfed cross or equal mixture,unselfed cross or equal mixture,1.0,True,
+CKDHL1906643,CK19,outside,C38,0.3832,1.1158,0.0922,1.133,0.8965,0.4044,0.4693,unselfed cross or equal mixture,unselfed cross or equal mixture,1.0,True,
+CKDHL1906714,CK19,outside,C38,0.0589,0.1715,0.0154,0.8012,0.9807,0.1128,0.1759,unequal mixture,unequal mixture,1.0,True,
+CKDHL1906769,CK19,outside,C27,0.1825,0.5447,0.6902,2.1378,0.8251,0.0596,0.0624,"cross, two selfings","cross, two selfings",0.975,True,
+CKDHL1906832,CK19,outside,C27,0.3115,0.9295,0.1624,1.396,0.8261,0.3293,0.3945,"cross, one selfing","cross, one selfing",0.9125,True,
+CKDHL1906850,CK19,outside,C27,0.2629,0.7844,0.1321,1.6838,0.9195,0.2499,0.2706,"cross, one selfing","cross, one selfing",0.9875,True,
+CKDHL1906488,CK19,outside,C23,0.0674,0.2042,0.0395,1.2867,0.9885,0.0915,0.1237,unequal mixture,unequal mixture,1.0,True,
+CKDHL1906563,CK19,outside,C23,0.2786,0.8436,0.0318,0.9594,0.9079,0.3031,0.3433,unequal mixture,unequal mixture,0.975,True,
+CKDHL1906588,CK19,outside,C23,0.2289,0.6931,0.0233,0.7019,0.9476,0.2736,0.3337,unequal mixture,unequal mixture,1.0,True,
+CKDHL1907772,CK19,outside,C45,0.1618,0.5139,0.0204,1.7783,0.9383,0.2189,0.3044,unequal mixture,unequal mixture,0.9875,True,
+CKDHL1907367,CK19,outside,C41,0.0981,0.3055,0.009,1.0445,0.9969,0.1361,0.1831,unequal mixture,unequal mixture,1.0,True,
+CKDHL1907382,CK19,outside,C41,0.1866,0.5807,0.0095,1.257,0.9837,0.2441,0.3158,unequal mixture,unequal mixture,1.0,True,
+CKDHL1907461,CK19,outside,C41,0.3298,1.0265,0.0885,1.3641,0.9436,0.3458,0.4004,not resolved,unselfed cross or equal mixture,0.5125,True,
+CKDHL1907822,CK19,outside,C49,0.1043,0.4063,0.0682,1.1196,0.9297,0.124,0.1425,unequal mixture,unequal mixture,1.0,True,
+CKDHL1907863,CK19,outside,C49,0.2536,0.9882,0.014,1.4696,0.9112,0.4126,0.525,unselfed cross or equal mixture,unselfed cross or equal mixture,0.9875,True,
+CKDHL1908308,CK19,outside,C1,0.2227,0.7421,0.2301,2.027,0.8471,0.2199,0.2667,"cross, one selfing","cross, one selfing",1.0,True,
+CKDHL192186,CK19,outside,C48,0.1516,0.5028,0.0158,0.9425,0.9592,0.2383,0.3756,unequal mixture,unequal mixture,1.0,True,
+CKDHL192187,CK19,outside,C48,0.2466,0.8176,0.0194,0.727,0.9822,0.3341,0.4766,unequal mixture,unequal mixture,0.85,True,
+CKDHL192489,CK19,outside,C17,0.1953,0.6978,0.2744,3.4876,0.8392,0.1734,0.2098,"cross, one selfing","cross, one selfing",0.8375,True,
+CKDHL192624,CK19,outside,C17,0.0926,0.331,0.0098,0.7671,0.9532,0.1646,0.2479,unequal mixture,unequal mixture,1.0,True,
+CKDHL192647,CK19,outside,C17,0.0554,0.198,0.0164,0.8493,1.0149,0.0857,0.1214,unequal mixture,unequal mixture,1.0,True,
+CKDHL1907667,CK19,outside,C45,0.0628,0.1993,0.0658,0.9899,0.983,0.1007,0.1604,unequal mixture,unequal mixture,1.0,True,
+CKDHL190288,CK19,outside,C46,0.0533,0.1817,0.0625,1.1626,0.9729,0.0722,0.1029,unequal mixture,unequal mixture,1.0,True,
+CKDHL164726,CK16,own family,C3,,,,,0.3755,0.0765,,"cross, one selfing","cross, one selfing",0.9625,True,0.393
+CKDHL164667,CK16,own family,C3,,,,,0.723,0.2203,,not resolved,unselfed cross or equal mixture,0.675,True,1.1318
+CKDHL164637,CK16,own family,C3,,,,,0.5171,0.1831,,not resolved,unequal mixture,0.5,True,0.9402
+CKDHL164658,CK16,own family,C3,,,,,0.4818,0.2324,,not resolved,unselfed cross or equal mixture,0.7875,True,1.194
+CKDHL163841,CK16,own family,C7,,,,,0.279,0.1627,,unselfed cross or equal mixture,unselfed cross or equal mixture,0.9625,True,0.9344
+CKDHL164170,CK16,own family,C10,,,,,0.417,0.1075,,not resolved,"cross, one selfing",0.7125,True,0.552
+CKDHL164281,CK16,own family,C4,,,,,0.7685,0.1148,,unequal mixture,unequal mixture,1.0,True,0.5612
+CKDHL163902,CK16,own family,C7,,,,,0.3521,0.1162,,not resolved,"cross, one selfing",0.5125,True,0.6674
+CKDHL164145,CK16,own family,C10,,,,,0.5427,0.2155,,not resolved,unselfed cross or equal mixture,0.7875,True,1.1115
+CKDHL164511,CK16,own family,C3,,,,,0.4724,0.1695,,not resolved,unequal mixture,0.65,True,0.8706
+CKDHL164689,CK16,own family,C3,,,,,0.4934,0.1414,,not resolved,unequal mixture,0.6,True,0.7263
+CKDHL163835,CK16,own family,C7,,,,,0.5499,0.061,,not resolved,"cross, one selfing",0.575,True,0.3504
+CKDHL164585,CK16,own family,C3,,,,,0.3503,0.2044,,unselfed cross or equal mixture,unselfed cross or equal mixture,0.95,True,1.0497
+CKDHL165851,CK16,own family,C30,,,,,0.4492,0.124,,not resolved,"cross, one selfing",0.5125,True,0.6601
+CKDHL165508,CK16,own family,C29,,,,,0.4241,0.0959,,not resolved,"cross, one selfing",0.75,True,0.4973
+CKDHL165502,CK16,own family,C33,,,,,0.3697,0.1724,,unselfed cross or equal mixture,unselfed cross or equal mixture,0.875,True,1.0025
+CKDHL165006,CK16,own family,C14,,,,,0.4169,0.2169,,unselfed cross or equal mixture,unselfed cross or equal mixture,0.85,True,1.1306
+CKDHL165903,CK16,own family,C30,,,,,0.9691,0.0678,,unequal mixture,unequal mixture,1.0,True,0.3533
+CKDHL1704896,CK17,own family,C52,,,,,0.8647,0.091,,unequal mixture,unequal mixture,1.0,True,0.4817
+CKDHL1704915,CK17,own family,C52,,,,,0.8851,0.1143,,unequal mixture,unequal mixture,1.0,True,0.5976
+CKDHL1704922,CK17,own family,C52,,,,,0.9755,0.1065,,not resolved,unequal mixture,1.0,False,0.5513
+CKDHL1704930,CK17,own family,C52,,,,,0.9128,0.0843,,unequal mixture,unequal mixture,1.0,True,0.4353
+CKDHL1704932,CK17,own family,C52,,,,,0.9287,0.061,,unequal mixture,unequal mixture,1.0,True,0.304
+CKDHL1708435,CK17,own family,C51,,,,,0.9444,0.0576,,unequal mixture,unequal mixture,1.0,True,0.2843
+CKDHL1719616,CK17,own family,C25,,,,,0.2849,0.1579,,unselfed cross or equal mixture,unselfed cross or equal mixture,0.95,True,0.8567
+CKDHL164886,CK16,own family,C2,,,,,0.5168,0.0678,,not resolved,"cross, one selfing",0.725,True,0.3513
+CKDHL165334,CK16,own family,C12,,,,,0.4849,0.1051,,not resolved,"cross, one selfing",0.525,True,0.5796
+CZDHL154591,CZ15,own family,C36,,,,,0.3977,0.1114,,not resolved,unequal mixture,0.4875,True,0.8098
+CZDHL154603,CZ15,own family,C36,,,,,0.4485,0.093,,not resolved,unequal mixture,0.4625,True,0.679
+CZDHL154607,CZ15,own family,C36,,,,,0.4826,0.1366,,not resolved,unequal mixture,0.5,True,0.9972
+CZDHL154640,CZ15,own family,C36,,,,,0.3936,0.0673,,"cross, one selfing","cross, one selfing",0.8375,True,0.488
+CZDHL154540,CZ15,own family,C36,,,,,0.3279,0.0562,,"cross, one selfing","cross, one selfing",0.975,True,0.4102
+CZDHL154695,CZ15,own family,C37,,,,,0.3046,0.1724,,unselfed cross or equal mixture,unselfed cross or equal mixture,0.95,True,1.0042
+CZDHL154706,CZ15,own family,C37,,,,,0.3569,0.0852,,"cross, one selfing","cross, one selfing",0.875,True,0.4936
+CZDHL154647,CZ15,own family,C37,,,,,0.4229,0.1128,,not resolved,"cross, one selfing",0.4875,True,0.6609
+CZDHL155422,CZ15,own family,C50,,,,,0.3677,0.1138,,not resolved,"cross, one selfing",0.575,True,0.6382
+CKDHL164782,CK16,own family,C2,,,,,0.6252,0.2237,,unselfed cross or equal mixture,unselfed cross or equal mixture,0.9625,True,1.1678
+CKDHL166084,CK16,own family,C22,,,,,0.5416,0.1153,,not resolved,unequal mixture,0.725,True,0.6149
+CKDHL165392,CK16,own family,C12,,,,,0.3745,0.1516,,not resolved,unselfed cross or equal mixture,0.6125,True,0.84
+CKDHL165241,CK16,own family,C11,,,,,0.3135,0.2286,,unselfed cross or equal mixture,unselfed cross or equal mixture,1.0,True,1.1951
+CKDHL164868,CK16,own family,C2,,,,,0.4133,0.2208,,unselfed cross or equal mixture,unselfed cross or equal mixture,0.875,True,1.1425
+CZDHL150823,CZ15,own family,C21,,,,,0.5556,0.1133,,unequal mixture,unequal mixture,0.8125,True,0.648
+CZDHL150858,CZ15,own family,C21,,,,,0.465,0.1041,,not resolved,"cross, one selfing",0.5625,True,0.5815
+CZDHL154732,CZ15,own family,C34,,,,,0.6486,0.2397,,unselfed cross or equal mixture,unselfed cross or equal mixture,0.9375,True,1.1753
+CZDHL154735,CZ15,own family,C34,,,,,0.629,0.2218,,not resolved,unselfed cross or equal mixture,0.7,True,1.0864
+CZDHL154778,CZ15,own family,C34,,,,,0.7354,0.1249,,unequal mixture,unequal mixture,1.0,True,0.6033
+CZDHL154785,CZ15,own family,C34,,,,,0.6681,0.1811,,unequal mixture,unequal mixture,0.85,True,0.8941
+CZDHL155153,CZ15,own family,C35,,,,,0.8068,0.0523,,unequal mixture,unequal mixture,1.0,True,0.2882
+CKDHL1904186,CK19,own family,C43,,,,,0.5909,0.0891,,unequal mixture,unequal mixture,0.95,True,0.494
+CKDHL1907247,CK19,own family,C28,,,,,0.6476,0.06,,unequal mixture,unequal mixture,1.0,True,0.4367
+CKDHL1907248,CK19,own family,C28,,,,,0.3512,0.1545,,unselfed cross or equal mixture,unselfed cross or equal mixture,0.975,True,1.1292
+CKDHL1800843,CK18,own family,C47,,,,,0.3997,0.1477,,not resolved,unequal mixture,0.4875,True,0.8306
+CKDHL190737,CK19,own family,C49,,,,,0.9538,0.0533,,unequal mixture,unequal mixture,1.0,True,0.2571
+CKDHL190775,CK19,own family,C49,,,,,1.0112,0.0542,,unequal mixture,unequal mixture,1.0,True,0.2622
+CKDHL1907983,CK19,own family,C53,,,,,0.3346,0.1066,,not resolved,unselfed cross or equal mixture,0.4875,True,0.7603
+CKDHL1906763,CK19,own family,C38,,,,,0.2821,0.1327,,unselfed cross or equal mixture,unselfed cross or equal mixture,0.9625,True,0.8699
+CKDHL1906423,CK19,own family,C23,,,,,0.8697,0.0576,,unequal mixture,unequal mixture,1.0,True,0.3655
+CKDHL1906449,CK19,own family,C23,,,,,0.2573,0.1264,,not resolved,unselfed cross or equal mixture,0.7625,True,0.8017
+CKDHL1906528,CK19,own family,C23,,,,,0.3107,0.1283,,not resolved,unselfed cross or equal mixture,0.725,True,0.814
+CKDHL1906561,CK19,own family,C23,,,,,0.8554,0.0542,,unequal mixture,unequal mixture,1.0,True,0.3225
+CKDHL1907466,CK19,own family,C41,,,,,0.3477,0.124,,unselfed cross or equal mixture,unselfed cross or equal mixture,0.9,True,0.8926
+CKDHL1907817,CK19,own family,C49,,,,,0.5606,0.0891,,not resolved,unequal mixture,0.6625,True,0.4513
+CKDHL1908257,CK19,own family,C1,,,,,0.385,0.1579,,unselfed cross or equal mixture,unselfed cross or equal mixture,0.9125,True,1.0922

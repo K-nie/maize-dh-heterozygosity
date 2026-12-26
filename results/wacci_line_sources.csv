@@ -1,0 +1,24 @@
+line,heterozygosity,recorded_variety,marker_group,source,support_log_likelihood,best_outside_source,complete_genotype_of,p_own_variety,p_other_source,set
+DHL266pop1,0.239,pop1,Pop5,own variety,-27.3,Pop2,,0.488,0.005,
+DHL5pop2,0.084,pop2,Pop2,own variety,-0.5,CIMMYT,,0.647,0.04,
+DHL276pop2,0.295,pop2,Pop2,own variety,14.9,CIMMYT,,0.269,0.015,
+DHL134pop1,0.227,pop1,Pop5,own variety,-36.9,IITA,,0.652,0.005,
+DHL39pop2,0.329,pop2,Pop2,own variety,33.8,CIMMYT,,0.139,0.01,
+DHL60pop3,0.363,pop3,Pop3,outside its variety,239.3,Landraces,,0.005,0.905,Landraces
+DHL111pop3,0.328,pop3,Pop3,outside its variety,160.1,CIMMYT,,0.005,0.597,WACCI
+DHL58pop4,0.205,pop4,Pop4,own variety,-176.8,Landraces,,1.0,0.005,
+DHL13pop5,0.1,pop5,Pop5,own variety,-10.8,Pop2,,0.741,0.005,
+DHL47pop5,0.082,pop5,Pop4,outside its variety,9.5,Pop5,,0.005,0.134,Unclear
+DHL147pop5,0.22,pop5,Pop2,own variety,23.4,Pop5,DHL144pop4 and DHL146pop2,0.259,0.04,
+DHL69pop4,0.067,pop4,Pop4,outside its variety,7.1,Pop5,,0.005,0.154,Unclear
+DHL130pop5,0.114,pop5,Pop3,unclear,23.0,Pop5,,0.612,0.109,
+DHL103pop5,0.176,pop5,Pop5,own variety,2.3,Pop2,,0.284,0.01,
+DHL71pop4,0.062,pop4,Pop4,own variety,-18.2,Pop5,,0.706,0.005,
+DHL104pop5,0.291,pop5,Pop5,own variety,-30.1,IITA,,0.582,0.005,
+DHL143pop5,0.122,pop5,Pop5,own variety,0.6,IITA,,0.423,0.005,
+DHL134pop2,0.072,pop2,Pop2,unclear,6.5,IITA,,0.393,0.264,
+DHL120pop5,0.329,pop5,Pop2,outside its variety,89.8,Pop5,,0.015,0.269,WACCI
+DHL8Pop2,0.069,pop2,Pop2,unclear,32.8,Landraces,,0.065,0.841,
+DHL222pop2,0.097,pop2,Pop2,own variety,-5.7,Pop5,DHL225pop2,0.771,0.005,
+DHL9pop3,0.087,pop3,Pop3,unclear,30.6,Pop1,,0.428,0.363,
+DHL34pop1,0.352,pop1,Pop3,outside its variety,174.7,Pop2,,0.005,0.498,WACCI

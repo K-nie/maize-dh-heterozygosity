@@ -1,0 +1,9 @@
+set,simulated_as,n,right_all,share_clear,right_clear
+non-family alleles,unselfed cross or equal mixture,2009,0.8975,0.9119,0.934
+non-family alleles,unequal mixture,1806,0.9551,0.9424,0.9783
+non-family alleles,backcross to own family,1972,0.9762,0.9067,0.9955
+non-family alleles,"cross, one selfing",1987,0.8561,0.7398,0.9415
+non-family alleles,"cross, two selfings",1834,0.9068,0.7737,0.9634
+own-family alleles only,unselfed cross or equal mixture,1493,0.864,0.7716,0.9531
+own-family alleles only,unequal mixture,1116,0.897,0.7375,0.9793
+own-family alleles only,"cross, one selfing",1361,0.8516,0.745,0.9566

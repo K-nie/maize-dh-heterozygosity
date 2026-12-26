@@ -1,0 +1,83 @@
+{
+  "title": "Data and code: heterozygosity in tropical maize doubled haploid lines",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "description": "<p>Genotypes, result tables and code for the study \"Heterozygous doubled haploid lines of tropical maize show genomic signatures of crosses and DNA mixtures\". The study compares 2,555 doubled haploid lines of CIMMYT, 150 doubled haploid lines of the West Africa Centre for Crop Improvement, 1,457 inbred lines of IITA and 304 African landrace plants genotyped with 2,065 shared DArTag SNPs. The deposit holds the input genotypes, the scripts for the family test, source tracing, classification of crosses and DNA mixtures, population statistics and simulated selection, and all result tables.</p><p>The code is released under the MIT licence. The WACCI genotypes and the result tables are released under CC BY 4.0. The genotypes of CIMMYT, IITA and the landraces keep the terms of their original records.</p>",
+  "creators": [
+    {
+      "name": "Narh-Madey, Benjamin",
+      "affiliation": "West Africa Centre for Crop Improvement, University of Ghana; Laboratory of Genetics, Wisconsin Energy Institute, J.F. Crow Institute for the Study of Evolution, University of Wisconsin–Madison",
+      "orcid": "0000-0002-6422-2521"
+    },
+    {
+      "name": "Abu, Pearl",
+      "affiliation": "West Africa Centre for Crop Improvement, University of Ghana",
+      "orcid": "0000-0002-3786-9485"
+    },
+    {
+      "name": "Ehemba, Georgina Lala",
+      "affiliation": "Institut Sénégalais de Recherches Agricoles, Senegal",
+      "orcid": "0000-0002-2654-1417"
+    },
+    {
+      "name": "Ankamah-Yeboah, Theresa",
+      "affiliation": "West Africa Centre for Crop Improvement, University of Ghana",
+      "orcid": "0000-0002-1354-3747"
+    },
+    {
+      "name": "Ofori Appiah, Patrick",
+      "affiliation": "Department of Crop Science, University of Ghana"
+    },
+    {
+      "name": "Kwakye, Comfort Frimpomaa",
+      "affiliation": "West Africa Centre for Crop Improvement, University of Ghana"
+    },
+    {
+      "name": "Danso, Benjamin Aboagye",
+      "affiliation": "Department of Crop and Soil Sciences Education, University of Skills Training and Entrepreneurial Development, Ghana",
+      "orcid": "0000-0002-0171-4676"
+    },
+    {
+      "name": "Amegashie, Andrew",
+      "affiliation": "West Africa Centre for Crop Improvement, University of Ghana"
+    },
+    {
+      "name": "Mensah, Precious Fiifi Archibald",
+      "affiliation": "West Africa Centre for Crop Improvement, University of Ghana"
+    },
+    {
+      "name": "Nelimor, Charles",
+      "affiliation": "CSIR-Savanna Agricultural Research Institute, Ghana",
+      "orcid": "0000-0001-5112-4917"
+    }
+  ],
+  "keywords": [
+    "maize",
+    "doubled haploid",
+    "heterozygosity",
+    "genetic purity",
+    "sample mixture",
+    "genomic selection",
+    "West Africa"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "10.6019/S-BSST3496",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.29966027.v1",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.24408357",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    }
+  ]
+}

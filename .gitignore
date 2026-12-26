@@ -1,0 +1,7 @@
+__pycache__/
+figures/
+results/figures/
+work/
+.Rhistory
+.RData
+.DS_Store

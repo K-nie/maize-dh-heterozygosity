@@ -1,0 +1,73 @@
+"run","trial","h2","gain_pct","se","handling"
+"single cross or mixture type","Lines per se,
+heterosis 0.4 SD",0.2,3.61578677501581,0.544570806673941,"Retained"
+"single cross or mixture type","Mixed DNA only",0.2,2.48180560770744,0.54053937875672,"Retained"
+"single cross or mixture type","Lines per se,
+heterosis 1.3 SD",0.2,3.33386549185153,0.591596351413913,"Retained"
+"single cross or mixture type","Testcross",0.2,2.64621281040952,0.687907136665644,"Retained"
+"single cross or mixture type","Lines per se,
+heterosis 2.6 SD",0.2,0.738376062378752,0.748063886087861,"Retained"
+"single cross or mixture type","Lines per se,
+heterosis 0.4 SD",0.4,1.52526644999445,0.306276359548658,"Retained"
+"single cross or mixture type","Mixed DNA only",0.4,1.49709506264305,0.339000140628735,"Retained"
+"single cross or mixture type","Lines per se,
+heterosis 1.3 SD",0.4,-0.220434047856735,0.381114954784671,"Retained"
+"single cross or mixture type","Testcross",0.4,1.58916835081899,0.415160192537511,"Retained"
+"single cross or mixture type","Lines per se,
+heterosis 2.6 SD",0.4,-4.40989415026122,0.552705399307727,"Retained"
+"single cross or mixture type","Lines per se,
+heterosis 0.4 SD",0.6,0.843545293242087,0.245695619145108,"Retained"
+"single cross or mixture type","Mixed DNA only",0.6,0.817630011594835,0.292962130905437,"Retained"
+"single cross or mixture type","Lines per se,
+heterosis 1.3 SD",0.6,-1.48469225531582,0.324579585334453,"Retained"
+"single cross or mixture type","Testcross",0.6,1.29462508381687,0.281645100277179,"Retained"
+"single cross or mixture type","Lines per se,
+heterosis 2.6 SD",0.6,-7.71788929149194,0.526047534152279,"Retained"
+"single cross or mixture type","Lines per se,
+heterosis 0.4 SD",0.2,3.46071848173267,0.525788993831168,"Retained, heterozygosity in the model"
+"single cross or mixture type","Mixed DNA only",0.2,2.36053860396754,0.528013438859629,"Retained, heterozygosity in the model"
+"single cross or mixture type","Lines per se,
+heterosis 1.3 SD",0.2,3.56965921938733,0.530183177940549,"Retained, heterozygosity in the model"
+"single cross or mixture type","Testcross",0.2,2.61428916115172,0.695540058675478,"Retained, heterozygosity in the model"
+"single cross or mixture type","Lines per se,
+heterosis 2.6 SD",0.2,3.67051877856185,0.520151469323904,"Retained, heterozygosity in the model"
+"single cross or mixture type","Lines per se,
+heterosis 0.4 SD",0.4,1.70737672091219,0.289753254821157,"Retained, heterozygosity in the model"
+"single cross or mixture type","Mixed DNA only",0.4,1.53148484460039,0.33447793751644,"Retained, heterozygosity in the model"
+"single cross or mixture type","Lines per se,
+heterosis 1.3 SD",0.4,1.66528801319997,0.29629534986816,"Retained, heterozygosity in the model"
+"single cross or mixture type","Testcross",0.4,1.65471226395695,0.416153090640118,"Retained, heterozygosity in the model"
+"single cross or mixture type","Lines per se,
+heterosis 2.6 SD",0.4,1.79530897951,0.30068411023897,"Retained, heterozygosity in the model"
+"single cross or mixture type","Lines per se,
+heterosis 0.4 SD",0.6,1.23585624475639,0.230789206085994,"Retained, heterozygosity in the model"
+"single cross or mixture type","Mixed DNA only",0.6,0.761729279126582,0.294674049240164,"Retained, heterozygosity in the model"
+"single cross or mixture type","Lines per se,
+heterosis 1.3 SD",0.6,1.20399585597144,0.229097208400633,"Retained, heterozygosity in the model"
+"single cross or mixture type","Testcross",0.6,1.26876740976733,0.28353850848055,"Retained, heterozygosity in the model"
+"single cross or mixture type","Lines per se,
+heterosis 2.6 SD",0.6,1.16592657573917,0.232879930327131,"Retained, heterozygosity in the model"
+"observed causes","Lines per se",0.2,3.37059387783353,0.431156531805653,"All retained"
+"observed causes","Testcross",0.2,3.63960015992036,0.545017307707519,"All retained"
+"observed causes","Lines per se",0.4,2.66979008760092,0.289362138884944,"All retained"
+"observed causes","Testcross",0.4,3.18132432827655,0.363595591712896,"All retained"
+"observed causes","Lines per se",0.6,1.73979044280031,0.230232412726072,"All retained"
+"observed causes","Testcross",0.6,2.41308123959439,0.286133832075257,"All retained"
+"observed causes","Lines per se",0.2,3.64828147987853,0.411039584603981,"All retained, heterozygosity in the model"
+"observed causes","Testcross",0.2,3.79145783516978,0.556150095893609,"All retained, heterozygosity in the model"
+"observed causes","Lines per se",0.4,2.95624536314587,0.2688038302126,"All retained, heterozygosity in the model"
+"observed causes","Testcross",0.4,3.19161022863837,0.360876130376678,"All retained, heterozygosity in the model"
+"observed causes","Lines per se",0.6,2.40568568442686,0.20573987839595,"All retained, heterozygosity in the model"
+"observed causes","Testcross",0.6,2.38318359088201,0.29053520590358,"All retained, heterozygosity in the model"
+"observed causes","Lines per se",0.2,2.26133430335405,0.398184293726403,"Crosses excluded, mixtures regenotyped"
+"observed causes","Testcross",0.2,2.41387587551834,0.476897059441498,"Crosses excluded, mixtures regenotyped"
+"observed causes","Lines per se",0.4,1.9535403820924,0.241950375393644,"Crosses excluded, mixtures regenotyped"
+"observed causes","Testcross",0.4,1.8842519687225,0.317049373320947,"Crosses excluded, mixtures regenotyped"
+"observed causes","Lines per se",0.6,1.85573106680067,0.183315547691788,"Crosses excluded, mixtures regenotyped"
+"observed causes","Testcross",0.6,1.79713121331511,0.244620100607708,"Crosses excluded, mixtures regenotyped"
+"observed causes","Lines per se",0.2,4.11676087873128,0.451731230540248,"All retained, mixtures regenotyped, heterozygosity in the model"
+"observed causes","Testcross",0.2,3.71748315602143,0.571849759635644,"All retained, mixtures regenotyped, heterozygosity in the model"
+"observed causes","Lines per se",0.4,3.22852590521622,0.286524784780828,"All retained, mixtures regenotyped, heterozygosity in the model"
+"observed causes","Testcross",0.4,3.1071910174193,0.368710706239579,"All retained, mixtures regenotyped, heterozygosity in the model"
+"observed causes","Lines per se",0.6,2.74374488058287,0.215756132916128,"All retained, mixtures regenotyped, heterozygosity in the model"
+"observed causes","Testcross",0.6,2.37857186970051,0.304418385980656,"All retained, mixtures regenotyped, heterozygosity in the model"

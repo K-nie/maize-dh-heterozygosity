@@ -1,0 +1,13 @@
+share_of_heterozygous_calls_lost,lost_allele,called_unequal_mixture,called_unselfed_cross,not_resolved,median_non_family_homozygous
+0.0,either allele at random,0.0,0.8725,0.05,0.0025
+0.0,one given allele at the same SNPs,0.0075,0.88,0.055,0.0024
+0.05,either allele at random,0.005,0.7775,0.1575,0.0273
+0.05,one given allele at the same SNPs,0.01,0.79,0.1375,0.0275
+0.1,either allele at random,0.03,0.5925,0.325,0.0548
+0.1,one given allele at the same SNPs,0.0375,0.5625,0.335,0.0549
+0.2,either allele at random,0.085,0.0325,0.7275,0.1118
+0.2,one given allele at the same SNPs,0.13,0.045,0.6675,0.1074
+0.3,either allele at random,0.0,0.0,0.2025,0.1783
+0.3,one given allele at the same SNPs,0.0175,0.0,0.2475,0.174
+0.5,either allele at random,0.0,0.0,0.1375,0.3368
+0.5,one given allele at the same SNPs,0.0025,0.0,0.12,0.3346

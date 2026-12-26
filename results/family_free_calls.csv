@@ -1,0 +1,700 @@
+line,set,density,share_of_genome,heterozygosity,probability_mixture,call,series,family_test,history
+CKDHL164235,CIMMYT,0.3,0.99,0.1094,1.0,mixture,CK16,"non-family alleles, source not identified",unequal mixture
+CKDHL163681,CIMMYT,0.4,0.9,0.1492,1.0,mixture,CK16,"non-family alleles, source not identified",not resolved
+CKDHL164478,CIMMYT,1.0,0.99,0.3705,0.0625,cross,CK16,"non-family alleles, source not identified",unselfed cross or equal mixture
+CKDHL163506,CIMMYT,0.4,0.99,0.1395,1.0,mixture,CK16,"non-family alleles, source not identified",unequal mixture
+CKDHL163603,CIMMYT,0.2,0.99,0.0823,1.0,mixture,CK16,"non-family alleles, source not identified",unequal mixture
+CKDHL164726,CIMMYT,0.7,0.3,0.0765,0.75,not resolved,CK16,own family only,"cross, one selfing"
+CKDHL164667,CIMMYT,0.7,0.75,0.2203,0.975,mixture,CK16,own family only,not resolved
+CKDHL163689,CIMMYT,1.0,0.75,0.2644,0.0,cross,CK16,"non-family alleles, source family identified",backcross to own family
+CKDHL163644,CIMMYT,0.8,0.99,0.2891,1.0,mixture,CK16,too few sister lines,
+CKDHL163714,CIMMYT,0.2,0.9,0.0552,1.0,mixture,CK16,unclear,
+CKDHL164637,CIMMYT,0.8,0.45,0.1831,0.4375,not resolved,CK16,own family only,not resolved
+CKDHL163863,CIMMYT,0.4,0.9,0.1366,1.0,mixture,CK16,"non-family alleles, source not identified",unequal mixture
+CKDHL163616,CIMMYT,0.9,0.6,0.214,0.075,cross,CK16,"non-family alleles, source family identified",backcross to own family
+CKDHL164658,CIMMYT,0.9,0.75,0.2324,0.2,not resolved,CK16,own family only,not resolved
+CKDHL163576,CIMMYT,0.9,0.99,0.3574,0.5875,not resolved,CK16,too few sister lines,
+CKDHL163841,CIMMYT,0.9,0.45,0.1627,0.2125,not resolved,CK16,own family only,unselfed cross or equal mixture
+CKDHL163587,CIMMYT,0.9,0.99,0.3346,0.8625,mixture,CK16,"non-family alleles, source family identified",not resolved
+CKDHL164170,CIMMYT,0.9,0.3,0.1075,0.1125,cross,CK16,own family only,not resolved
+CKDHL163894,CIMMYT,0.5,0.75,0.1521,1.0,mixture,CK16,"non-family alleles, source not identified",not resolved
+CKDHL163738,CIMMYT,1.0,0.99,0.4969,0.0,cross,CK16,"non-family alleles, source family identified",not resolved
+CKDHL163660,CIMMYT,0.9,0.99,0.3492,0.725,not resolved,CK16,too few sister lines,
+CKDHL164604,CIMMYT,0.9,0.99,0.3429,0.725,not resolved,CK16,"non-family alleles, source family identified",not resolved
+CKDHL164571,CIMMYT,1.0,0.9,0.3346,0.0625,cross,CK16,"non-family alleles, source family identified",backcross to own family
+CKDHL164141,CIMMYT,0.2,0.99,0.0867,1.0,mixture,CK16,"non-family alleles, source not identified",unequal mixture
+CKDHL163761,CIMMYT,0.9,0.99,0.3128,0.9125,mixture,CK16,"non-family alleles, source family identified",unequal mixture
+CKDHL164281,CIMMYT,0.5,0.6,0.1148,1.0,mixture,CK16,own family only,unequal mixture
+CKDHL163902,CIMMYT,0.8,0.3,0.1162,0.325,not resolved,CK16,own family only,not resolved
+CKDHL163942,CIMMYT,0.9,0.9,0.307,0.725,not resolved,CK16,"non-family alleles, source family identified",unequal mixture
+CKDHL164202,CIMMYT,0.9,0.99,0.3245,0.7125,not resolved,CK16,"non-family alleles, source family identified",unequal mixture
+CKDHL163973,CIMMYT,0.5,0.99,0.1816,1.0,mixture,CK16,"non-family alleles, source not identified",unequal mixture
+CKDHL164145,CIMMYT,0.8,0.6,0.2155,0.3375,not resolved,CK16,own family only,not resolved
+CKDHL164043,CIMMYT,0.6,0.99,0.2421,1.0,mixture,CK16,"non-family alleles, source not identified",unequal mixture
+CKDHL164511,CIMMYT,0.8,0.6,0.1695,0.65,not resolved,CK16,own family only,not resolved
+CKDHL164689,CIMMYT,0.7,0.45,0.1414,0.9375,mixture,CK16,own family only,not resolved
+CKDHL163835,CIMMYT,0.5,0.3,0.061,1.0,mixture,CK16,own family only,not resolved
+CKDHL163892,CIMMYT,0.9,0.99,0.3201,0.775,not resolved,CK16,too few sister lines,
+CKDHL164585,CIMMYT,1.0,0.6,0.2044,0.0,cross,CK16,own family only,unselfed cross or equal mixture
+CKDHL163558,CIMMYT,0.5,0.99,0.2029,1.0,mixture,CK16,"non-family alleles, source not identified",unequal mixture
+CKDHL164672,CIMMYT,0.6,0.75,0.1637,0.9875,mixture,CK16,"non-family alleles, source not identified",not resolved
+CKDHL163874,CIMMYT,0.9,0.99,0.3438,0.6375,not resolved,CK16,"non-family alleles, source not identified",not resolved
+CKDHL163515,CIMMYT,0.9,0.99,0.3584,0.5875,not resolved,CK16,"non-family alleles, source not identified",unselfed cross or equal mixture
+CKDHL164028,CIMMYT,0.2,0.99,0.0833,1.0,mixture,CK16,"non-family alleles, source not identified",unequal mixture
+CKDHL165851,CIMMYT,0.8,0.45,0.124,0.75,not resolved,CK16,own family only,not resolved
+CKDHL164966,CIMMYT,0.9,0.99,0.3375,0.8125,mixture,CK16,"non-family alleles, source not identified",not resolved
+CKDHL164894,CIMMYT,0.2,0.99,0.091,1.0,mixture,CK16,"non-family alleles, source not identified",unequal mixture
+CKDHL165913,CIMMYT,0.5,0.75,0.1496,1.0,mixture,CK16,too few sister lines,
+CKDHL165917,CIMMYT,0.7,0.9,0.2363,1.0,mixture,CK16,too few sister lines,
+CKDHL165508,CIMMYT,0.9,0.45,0.0959,0.325,not resolved,CK16,own family only,not resolved
+CKDHL164910,CIMMYT,0.3,0.99,0.109,1.0,mixture,CK16,"non-family alleles, source not identified",unequal mixture
+CKDHL165766,CIMMYT,0.9,0.75,0.2765,0.1375,cross,CK16,"non-family alleles, source not identified","cross, one selfing"
+CKDHL165929,CIMMYT,0.2,0.9,0.063,1.0,mixture,CK16,unclear,
+CKDHL165905,CIMMYT,0.2,0.75,0.0504,1.0,mixture,CK16,too few sister lines,
+CKDHL164892,CIMMYT,0.8,0.6,0.1637,0.675,not resolved,CK16,"non-family alleles, source family identified",not resolved
+CKDHL165668,CIMMYT,0.6,0.9,0.2286,1.0,mixture,CK16,"non-family alleles, source family identified",not resolved
+CKDHL165502,CIMMYT,0.9,0.45,0.1724,0.2,not resolved,CK16,own family only,unselfed cross or equal mixture
+CKDHL165006,CIMMYT,0.9,0.6,0.2169,0.075,cross,CK16,own family only,unselfed cross or equal mixture
+CKDHL165903,CIMMYT,0.2,0.9,0.0678,1.0,mixture,CK16,own family only,unequal mixture
+CKDHL165915,CIMMYT,0.3,0.99,0.1036,1.0,mixture,CK16,too few sister lines,
+CKDHL1500186,CIMMYT,0.9,0.3,0.0964,0.075,cross,CK15,too few sister lines,
+CKDHL150342,CIMMYT,0.9,0.75,0.246,0.1625,cross,CK15,too few sister lines,
+CKDHL151851,CIMMYT,0.4,0.45,0.0789,1.0,mixture,CK15,too few sister lines,
+CKDHL152149,CIMMYT,0.8,0.6,0.201,0.4875,not resolved,CK15,too few sister lines,
+CKDHL152342,CIMMYT,0.9,0.6,0.2063,0.1,cross,CK15,too few sister lines,
+CKDHL152554,CIMMYT,0.9,0.15,0.0508,0.0,cross,CK15,too few sister lines,
+CKDHL152591,CIMMYT,0.9,0.45,0.1094,0.2875,not resolved,CK15,too few sister lines,
+CKDHL152653,CIMMYT,0.9,0.45,0.17,0.2125,not resolved,CK15,too few sister lines,
+CKDHL1704885,CIMMYT,0.9,0.75,0.2818,0.1375,cross,CK17,unclear,
+CKDHL1704896,CIMMYT,0.3,0.75,0.091,1.0,mixture,CK17,own family only,unequal mixture
+CKDHL1704915,CIMMYT,0.4,0.75,0.1143,1.0,mixture,CK17,own family only,unequal mixture
+CKDHL1704922,CIMMYT,0.3,0.9,0.1065,1.0,mixture,CK17,own family only,not resolved
+CKDHL1704929,CIMMYT,0.7,0.9,0.2596,1.0,mixture,CK17,"non-family alleles, source family identified",backcross to own family
+CKDHL1704930,CIMMYT,0.3,0.75,0.0843,1.0,mixture,CK17,own family only,unequal mixture
+CKDHL1704932,CIMMYT,0.2,0.75,0.061,1.0,mixture,CK17,own family only,unequal mixture
+CKDHL1704962,CIMMYT,0.3,0.99,0.1196,1.0,mixture,CK17,"non-family alleles, source family identified",not resolved
+CKDHL1704968,CIMMYT,0.8,0.99,0.3061,1.0,mixture,CK17,"non-family alleles, source family identified",not resolved
+CKDHL1705058,CIMMYT,0.5,0.9,0.1637,1.0,mixture,CK17,unclear,
+CKDHL1703034,CIMMYT,0.8,0.6,0.1981,0.5375,not resolved,CK17,too few sister lines,
+CKDHL1705671,CIMMYT,0.9,0.3,0.0814,0.0625,cross,CK17,too few sister lines,
+CKDHL1705950,CIMMYT,0.9,0.99,0.3487,0.5875,not resolved,CK17,too few sister lines,
+CKDHL1706026,CIMMYT,1.0,0.75,0.3046,0.0125,cross,CK17,too few sister lines,
+CKDHL1706443,CIMMYT,0.9,0.3,0.0973,0.075,cross,CK17,too few sister lines,
+CKDHL1706457,CIMMYT,0.9,0.3,0.1467,0.1,cross,CK17,"non-family alleles, source family identified",not resolved
+CKDHL1706583,CIMMYT,1.0,0.6,0.2804,0.025,cross,CK17,too few sister lines,
+CKDHL1707449,CIMMYT,0.5,0.6,0.1293,1.0,mixture,CK17,too few sister lines,
+CKDHL1708336,CIMMYT,1.0,0.9,0.3961,0.025,cross,CK17,too few sister lines,
+CKDHL1708381,CIMMYT,1.0,0.99,0.3709,0.0625,cross,CK17,"non-family alleles, source family identified",unselfed cross or equal mixture
+CKDHL1708400,CIMMYT,0.2,0.99,0.0649,1.0,mixture,CK17,"non-family alleles, source not identified",unequal mixture
+CKDHL1708435,CIMMYT,0.2,0.75,0.0576,1.0,mixture,CK17,own family only,unequal mixture
+CKDHL1708533,CIMMYT,0.4,0.99,0.1646,1.0,mixture,CK17,unclear,
+CKDHL1716362,CIMMYT,0.2,0.99,0.0852,1.0,mixture,CK17,unclear,
+CKDHL1716364,CIMMYT,0.6,0.99,0.2324,1.0,mixture,CK17,"non-family alleles, source family identified",not resolved
+CKDHL1716373,CIMMYT,0.2,0.99,0.0755,1.0,mixture,CK17,unclear,
+CKDHL1716387,CIMMYT,0.9,0.6,0.231,0.05,cross,CK17,too few sister lines,
+CKDHL1716392,CIMMYT,1.0,0.99,0.3642,0.1,cross,CK17,"non-family alleles, source not identified",unselfed cross or equal mixture
+CKDHL1716413,CIMMYT,0.7,0.99,0.2455,1.0,mixture,CK17,"non-family alleles, source family identified",not resolved
+CKDHL1712680,CIMMYT,0.8,0.45,0.1226,0.775,not resolved,CK17,too few sister lines,
+CKDHL1712733,CIMMYT,1.0,0.99,0.4281,0.0,cross,CK17,too few sister lines,
+CKDHL1712792,CIMMYT,1.0,0.75,0.277,0.025,cross,CK17,too few sister lines,
+CKDHL1712808,CIMMYT,0.9,0.9,0.3138,0.7375,not resolved,CK17,"non-family alleles, source family identified",not resolved
+CKDHL1712813,CIMMYT,1.0,0.99,0.3661,0.0625,cross,CK17,"non-family alleles, source family identified",unselfed cross or equal mixture
+CKDHL1712842,CIMMYT,1.0,0.9,0.34,0.0625,cross,CK17,too few sister lines,
+CKDHL1712852,CIMMYT,0.8,0.75,0.1947,0.6875,not resolved,CK17,too few sister lines,
+CKDHL1712865,CIMMYT,0.9,0.6,0.2281,0.0625,cross,CK17,too few sister lines,
+CKDHL1712875,CIMMYT,0.8,0.6,0.2194,0.3125,not resolved,CK17,too few sister lines,
+CKDHL1712965,CIMMYT,0.8,0.6,0.2111,0.4,not resolved,CK17,too few sister lines,
+CKDHL1712967,CIMMYT,0.9,0.15,0.0513,0.0,cross,CK17,too few sister lines,
+CKDHL1713065,CIMMYT,0.2,0.99,0.076,1.0,mixture,CK17,unclear,
+CKDHL1714318,CIMMYT,0.8,0.6,0.199,0.5125,not resolved,CK17,unclear,
+CKDHL1714398,CIMMYT,0.5,0.45,0.0877,1.0,mixture,CK17,unclear,
+CKDHL1717071,CIMMYT,0.9,0.45,0.1201,0.2625,not resolved,CK17,too few sister lines,
+CKDHL1719616,CIMMYT,1.0,0.45,0.1579,0.0125,cross,CK17,own family only,unselfed cross or equal mixture
+CKDHL1718628,CIMMYT,0.8,0.3,0.0639,0.275,not resolved,CK17,too few sister lines,
+CKDHL1719138,CIMMYT,1.0,0.99,0.4673,0.0,cross,CK17,too few sister lines,
+CKDHL1719352,CIMMYT,0.2,0.75,0.0533,1.0,mixture,CK17,too few sister lines,
+CKDHL1720469,CIMMYT,0.3,0.9,0.0949,1.0,mixture,CK17,too few sister lines,
+CKDHL1720616,CIMMYT,0.8,0.9,0.2818,1.0,mixture,CK17,too few sister lines,
+CKDHL1720665,CIMMYT,0.4,0.99,0.1433,1.0,mixture,CK17,too few sister lines,
+CKDHL1720872,CIMMYT,0.5,0.9,0.1661,1.0,mixture,CK17,too few sister lines,
+CKDHL164886,CIMMYT,0.6,0.45,0.0678,1.0,mixture,CK16,own family only,not resolved
+CKDHL165105,CIMMYT,0.8,0.6,0.1608,0.5,not resolved,CK16,"non-family alleles, source family identified","cross, one selfing"
+CKDHL165334,CIMMYT,0.7,0.45,0.1051,0.975,mixture,CK16,own family only,not resolved
+CKDHL166035,CIMMYT,0.3,0.6,0.0785,1.0,mixture,CK16,too few sister lines,
+CKDHL166085,CIMMYT,0.4,0.9,0.1366,1.0,mixture,CK16,"non-family alleles, source not identified",not resolved
+CKDHL166087,CIMMYT,0.3,0.6,0.0755,1.0,mixture,CK16,too few sister lines,
+CKDHL166096,CIMMYT,0.8,0.99,0.3012,1.0,mixture,CK16,"non-family alleles, source family identified",unequal mixture
+CKDHL166098,CIMMYT,0.3,0.99,0.0954,1.0,mixture,CK16,"non-family alleles, source family identified",unequal mixture
+CKDHL166101,CIMMYT,0.4,0.99,0.1327,1.0,mixture,CK16,"non-family alleles, source not identified",unequal mixture
+CKDHL166104,CIMMYT,0.9,0.9,0.3274,0.7375,not resolved,CK16,"non-family alleles, source family identified",not resolved
+CKDHL166115,CIMMYT,0.7,0.99,0.2731,1.0,mixture,CK16,"non-family alleles, source family identified",unequal mixture
+CKDHL166116,CIMMYT,1.0,0.99,0.3918,0.0125,cross,CK16,"non-family alleles, source family identified",unselfed cross or equal mixture
+CZDHL154591,CIMMYT,0.9,0.45,0.1114,0.275,not resolved,CZ15,own family only,not resolved
+CZDHL154603,CIMMYT,0.8,0.3,0.093,0.2875,not resolved,CZ15,own family only,not resolved
+CZDHL154607,CIMMYT,0.8,0.45,0.1366,0.8,not resolved,CZ15,own family only,not resolved
+CZDHL154640,CIMMYT,0.8,0.3,0.0673,0.275,not resolved,CZ15,own family only,"cross, one selfing"
+CZDHL154540,CIMMYT,0.9,0.15,0.0562,0.0,cross,CZ15,own family only,"cross, one selfing"
+CZDHL154574,CIMMYT,0.5,0.75,0.1332,1.0,mixture,CZ15,unclear,
+CZDHL154650,CIMMYT,0.9,0.75,0.2707,0.15,cross,CZ15,"non-family alleles, source family identified",not resolved
+CZDHL154687,CIMMYT,0.2,0.99,0.0906,1.0,mixture,CZ15,"non-family alleles, source family identified",unequal mixture
+CZDHL154695,CIMMYT,0.9,0.45,0.1724,0.2,not resolved,CZ15,own family only,unselfed cross or equal mixture
+CZDHL154703,CIMMYT,0.9,0.75,0.2673,0.15,cross,CZ15,"non-family alleles, source family identified",backcross to own family
+CZDHL154705,CIMMYT,0.8,0.6,0.1835,0.575,not resolved,CZ15,unclear,
+CZDHL154706,CIMMYT,0.7,0.3,0.0852,0.7625,not resolved,CZ15,own family only,"cross, one selfing"
+CZDHL154647,CIMMYT,0.7,0.3,0.1128,0.85,mixture,CZ15,own family only,not resolved
+CZDHL155422,CIMMYT,0.8,0.45,0.1138,0.8,not resolved,CZ15,own family only,not resolved
+CZDHL155626,CIMMYT,0.8,0.75,0.2508,0.35,not resolved,CZ15,"non-family alleles, source family identified","cross, one selfing"
+CZDHL155365,CIMMYT,1.0,0.75,0.307,0.0125,cross,CZ15,too few sister lines,
+CZDHL155049,CIMMYT,0.2,0.75,0.056,1.0,mixture,CZ15,too few sister lines,
+CZDHL155329,CIMMYT,0.3,0.99,0.1022,1.0,mixture,CZ15,too few sister lines,
+CKDHL165099,CIMMYT,0.5,0.9,0.1768,1.0,mixture,CK16,"non-family alleles, source family identified",unequal mixture
+CKDHL164815,CIMMYT,0.2,0.99,0.0697,1.0,mixture,CK16,unclear,
+CZDHL140117,CIMMYT,0.9,0.45,0.1424,0.225,not resolved,CZ14,too few sister lines,
+CZDHL140119,CIMMYT,0.9,0.75,0.2363,0.1875,cross,CZ14,too few sister lines,
+CZDHL140120,CIMMYT,0.9,0.45,0.2058,0.075,cross,CZ14,too few sister lines,
+CZDHL140122,CIMMYT,0.9,0.6,0.1956,0.1125,cross,CZ14,too few sister lines,
+CZDHL140125,CIMMYT,0.7,0.45,0.1264,0.95,mixture,CZ14,too few sister lines,
+CZDHL140126,CIMMYT,0.8,0.9,0.2993,1.0,mixture,CZ14,too few sister lines,
+CZDHL140127,CIMMYT,0.7,0.9,0.2397,1.0,mixture,CZ14,too few sister lines,
+CZDHL140143,CIMMYT,0.8,0.9,0.2925,1.0,mixture,CZ14,too few sister lines,
+CZDHL140144,CIMMYT,0.5,0.75,0.1472,1.0,mixture,CZ14,too few sister lines,
+CZDHL140146,CIMMYT,0.9,0.6,0.1918,0.1125,cross,CZ14,too few sister lines,
+CZDHL140147,CIMMYT,1.0,0.9,0.3981,0.025,cross,CZ14,too few sister lines,
+CZDHL140149,CIMMYT,0.8,0.45,0.1646,0.675,not resolved,CZ14,too few sister lines,
+CZDHL140150,CIMMYT,0.9,0.75,0.2828,0.1375,cross,CZ14,too few sister lines,
+CKDHL164221,CIMMYT,0.2,0.99,0.0586,1.0,mixture,CK16,"non-family alleles, source not identified",unequal mixture
+CKDHL164782,CIMMYT,0.8,0.6,0.2237,0.2875,not resolved,CK16,own family only,unselfed cross or equal mixture
+CKDHL164829,CIMMYT,1.0,0.99,0.3845,0.0125,cross,CK16,"non-family alleles, source not identified",unselfed cross or equal mixture
+CKDHL165068,CIMMYT,1.0,0.99,0.4436,0.0125,cross,CK16,"non-family alleles, source not identified",not resolved
+CKDHL166084,CIMMYT,0.7,0.45,0.1153,0.9375,mixture,CK16,own family only,not resolved
+CKDHL165144,CIMMYT,0.8,0.99,0.2862,1.0,mixture,CK16,"non-family alleles, source family identified",unequal mixture
+CKDHL165392,CIMMYT,0.9,0.45,0.1516,0.225,not resolved,CK16,own family only,not resolved
+CKDHL165241,CIMMYT,0.9,0.6,0.2286,0.05,cross,CK16,own family only,unselfed cross or equal mixture
+CKDHL164868,CIMMYT,0.9,0.6,0.2208,0.0625,cross,CK16,own family only,unselfed cross or equal mixture
+CKDHL165109,CIMMYT,1.0,0.9,0.3337,0.0625,cross,CK16,"non-family alleles, source family identified",backcross to own family
+CKDHL165071,CIMMYT,0.8,0.3,0.1148,0.325,not resolved,CK16,"non-family alleles, source not identified",not resolved
+CZDHL150463,CIMMYT,1.0,0.99,0.4378,0.0,cross,CZ15,too few sister lines,
+CZDHL150414,CIMMYT,0.8,0.75,0.2107,0.575,not resolved,CZ15,too few sister lines,
+CZDHL150789,CIMMYT,0.2,0.99,0.0789,1.0,mixture,CZ15,"non-family alleles, source not identified",unequal mixture
+CZDHL150890,CIMMYT,0.9,0.9,0.2576,0.825,mixture,CZ15,"non-family alleles, source not identified",not resolved
+CZDHL150893,CIMMYT,0.8,0.75,0.2407,0.3625,not resolved,CZ15,"non-family alleles, source not identified","cross, one selfing"
+CZDHL150904,CIMMYT,0.8,0.6,0.2116,0.3875,not resolved,CZ15,"non-family alleles, source not identified","cross, one selfing"
+CZDHL150821,CIMMYT,1.0,0.9,0.353,0.05,cross,CZ15,too few sister lines,
+CZDHL150823,CIMMYT,0.9,0.3,0.1133,0.125,cross,CZ15,own family only,unequal mixture
+CZDHL150833,CIMMYT,0.9,0.9,0.3496,0.1875,cross,CZ15,"non-family alleles, source not identified",not resolved
+CZDHL150835,CIMMYT,0.9,0.75,0.3027,0.075,cross,CZ15,"non-family alleles, source not identified","cross, one selfing"
+CZDHL150841,CIMMYT,0.7,0.75,0.1947,0.95,mixture,CZ15,"non-family alleles, source not identified","cross, one selfing"
+CZDHL150845,CIMMYT,0.8,0.6,0.2484,0.2125,not resolved,CZ15,"non-family alleles, source family identified",backcross to own family
+CZDHL150858,CIMMYT,0.9,0.45,0.1041,0.3125,not resolved,CZ15,own family only,not resolved
+CZDHL150860,CIMMYT,0.9,0.6,0.1995,0.075,cross,CZ15,"non-family alleles, source not identified",not resolved
+CZDHL150866,CIMMYT,1.0,0.99,0.3714,0.075,cross,CZ15,"non-family alleles, source not identified",unselfed cross or equal mixture
+CZDHL150796,CIMMYT,0.9,0.6,0.215,0.075,cross,CZ15,"non-family alleles, source not identified","cross, one selfing"
+CZDHL150870,CIMMYT,0.9,0.9,0.292,0.75,not resolved,CZ15,"non-family alleles, source not identified","cross, one selfing"
+CZDHL151346,CIMMYT,1.0,0.75,0.3303,0.0125,cross,CZ15,too few sister lines,
+CZDHL151348,CIMMYT,1.0,0.99,0.4416,0.0,cross,CZ15,too few sister lines,
+CZDHL151354,CIMMYT,0.8,0.45,0.1656,0.6375,not resolved,CZ15,too few sister lines,
+CZDHL151356,CIMMYT,0.9,0.75,0.2513,0.1875,cross,CZ15,too few sister lines,
+CZDHL151252,CIMMYT,0.8,0.75,0.2542,0.3375,not resolved,CZ15,too few sister lines,
+CZDHL151253,CIMMYT,0.9,0.6,0.1932,0.1125,cross,CZ15,too few sister lines,
+CZDHL151378,CIMMYT,0.9,0.6,0.2591,0.025,cross,CZ15,too few sister lines,
+CZDHL151381,CIMMYT,0.8,0.75,0.2436,0.35,not resolved,CZ15,too few sister lines,
+CZDHL151384,CIMMYT,0.8,0.6,0.2199,0.325,not resolved,CZ15,too few sister lines,
+CZDHL151396,CIMMYT,1.0,0.9,0.3438,0.0625,cross,CZ15,too few sister lines,
+CZDHL151405,CIMMYT,0.8,0.9,0.2935,1.0,mixture,CZ15,too few sister lines,
+CZDHL151421,CIMMYT,0.8,0.6,0.2034,0.475,not resolved,CZ15,too few sister lines,
+CZDHL151505,CIMMYT,0.8,0.45,0.1617,0.725,not resolved,CZ15,too few sister lines,
+CZDHL151511,CIMMYT,1.0,0.9,0.3792,0.0375,cross,CZ15,too few sister lines,
+CZDHL151243,CIMMYT,1.0,0.99,0.4513,0.0125,cross,CZ15,too few sister lines,
+CZDHL151552,CIMMYT,0.7,0.3,0.093,0.7625,not resolved,CZ15,too few sister lines,
+CZDHL151565,CIMMYT,0.8,0.6,0.2179,0.325,not resolved,CZ15,too few sister lines,
+CZDHL151310,CIMMYT,0.2,0.99,0.0828,1.0,mixture,CZ15,too few sister lines,
+CZDHL151316,CIMMYT,0.9,0.45,0.1458,0.225,not resolved,CZ15,too few sister lines,
+CZDHL151322,CIMMYT,1.0,0.9,0.3637,0.05,cross,CZ15,too few sister lines,
+CZDHL151323,CIMMYT,0.9,0.6,0.2397,0.0375,cross,CZ15,too few sister lines,
+CZDHL151837,CIMMYT,1.0,0.6,0.2697,0.0,cross,CZ15,too few sister lines,
+CZDHL151727,CIMMYT,0.9,0.99,0.3574,0.725,not resolved,CZ15,too few sister lines,
+CZDHL151875,CIMMYT,0.8,0.6,0.1753,0.625,not resolved,CZ15,too few sister lines,
+CZDHL151730,CIMMYT,0.8,0.6,0.2121,0.3875,not resolved,CZ15,too few sister lines,
+CZDHL151916,CIMMYT,1.0,0.6,0.215,0.0,cross,CZ15,too few sister lines,
+CZDHL151937,CIMMYT,0.9,0.6,0.2446,0.025,cross,CZ15,too few sister lines,
+CZDHL151938,CIMMYT,0.8,0.75,0.246,0.3375,not resolved,CZ15,too few sister lines,
+CZDHL151940,CIMMYT,0.9,0.75,0.3085,0.075,cross,CZ15,too few sister lines,
+CZDHL151941,CIMMYT,0.7,0.45,0.1215,0.9375,mixture,CZ15,too few sister lines,
+CZDHL151960,CIMMYT,1.0,0.3,0.1356,0.0,cross,CZ15,too few sister lines,
+CZDHL151984,CIMMYT,1.0,0.6,0.2262,0.0,cross,CZ15,too few sister lines,
+CZDHL151743,CIMMYT,0.8,0.75,0.247,0.35,not resolved,CZ15,too few sister lines,
+CZDHL151745,CIMMYT,0.8,0.9,0.2939,1.0,mixture,CZ15,too few sister lines,
+CZDHL151747,CIMMYT,0.9,0.6,0.1952,0.1125,cross,CZ15,too few sister lines,
+CZDHL151779,CIMMYT,1.0,0.75,0.2712,0.025,cross,CZ15,too few sister lines,
+CZDHL151800,CIMMYT,1.0,0.75,0.3467,0.0125,cross,CZ15,too few sister lines,
+CZDHL152104,CIMMYT,1.0,0.6,0.2077,0.0,cross,CZ15,too few sister lines,
+CZDHL152127,CIMMYT,0.8,0.75,0.2252,0.425,not resolved,CZ15,too few sister lines,
+CZDHL152135,CIMMYT,0.8,0.75,0.2518,0.3375,not resolved,CZ15,too few sister lines,
+CZDHL152150,CIMMYT,0.9,0.3,0.1245,0.15,cross,CZ15,too few sister lines,
+CZDHL152152,CIMMYT,1.0,0.75,0.3501,0.0125,cross,CZ15,too few sister lines,
+CZDHL152158,CIMMYT,1.0,0.99,0.4746,0.0,cross,CZ15,too few sister lines,
+CZDHL152162,CIMMYT,0.9,0.45,0.17,0.2125,not resolved,CZ15,too few sister lines,
+CZDHL152171,CIMMYT,0.8,0.6,0.2063,0.4375,not resolved,CZ15,too few sister lines,
+CZDHL152174,CIMMYT,0.7,0.75,0.2224,0.975,mixture,CZ15,too few sister lines,
+CZDHL152180,CIMMYT,0.9,0.75,0.2678,0.15,cross,CZ15,too few sister lines,
+CZDHL152185,CIMMYT,0.9,0.75,0.2765,0.1375,cross,CZ15,too few sister lines,
+CZDHL152188,CIMMYT,1.0,0.9,0.4257,0.025,cross,CZ15,too few sister lines,
+CZDHL152189,CIMMYT,0.8,0.75,0.2077,0.6125,not resolved,CZ15,too few sister lines,
+CZDHL152200,CIMMYT,1.0,0.9,0.3559,0.05,cross,CZ15,too few sister lines,
+CZDHL152201,CIMMYT,1.0,0.3,0.1123,0.0125,cross,CZ15,too few sister lines,
+CZDHL152208,CIMMYT,1.0,0.75,0.3317,0.0125,cross,CZ15,too few sister lines,
+CZDHL152023,CIMMYT,0.9,0.3,0.0818,0.0625,cross,CZ15,too few sister lines,
+CZDHL152067,CIMMYT,0.8,0.9,0.2944,1.0,mixture,CZ15,too few sister lines,
+CZDHL152087,CIMMYT,0.5,0.99,0.1932,1.0,mixture,CZ15,too few sister lines,
+CZDHL152092,CIMMYT,0.6,0.75,0.2136,1.0,mixture,CZ15,too few sister lines,
+CZDHL152093,CIMMYT,1.0,0.99,0.4184,0.0,cross,CZ15,too few sister lines,
+CZDHL152492,CIMMYT,0.3,0.75,0.078,1.0,mixture,CZ15,too few sister lines,
+CZDHL152522,CIMMYT,1.0,0.9,0.3985,0.025,cross,CZ15,too few sister lines,
+CZDHL152541,CIMMYT,0.4,0.9,0.1274,1.0,mixture,CZ15,too few sister lines,
+CZDHL152390,CIMMYT,0.2,0.9,0.0649,1.0,mixture,CZ15,too few sister lines,
+CZDHL152552,CIMMYT,0.8,0.3,0.0925,0.3,not resolved,CZ15,too few sister lines,
+CZDHL152556,CIMMYT,0.2,0.75,0.0523,1.0,mixture,CZ15,too few sister lines,
+CZDHL152584,CIMMYT,0.9,0.3,0.1148,0.125,cross,CZ15,too few sister lines,
+CZDHL152590,CIMMYT,0.8,0.45,0.1506,0.75,not resolved,CZ15,too few sister lines,
+CZDHL152612,CIMMYT,0.9,0.45,0.2015,0.075,cross,CZ15,too few sister lines,
+CZDHL152624,CIMMYT,0.9,0.6,0.2082,0.0875,cross,CZ15,too few sister lines,
+CZDHL152650,CIMMYT,0.9,0.99,0.3312,0.8875,mixture,CZ15,too few sister lines,
+CZDHL152666,CIMMYT,0.8,0.15,0.0741,0.0,cross,CZ15,too few sister lines,
+CZDHL152691,CIMMYT,0.8,0.15,0.0639,0.0,cross,CZ15,too few sister lines,
+CZDHL152420,CIMMYT,0.2,0.9,0.0547,1.0,mixture,CZ15,too few sister lines,
+CZDHL152430,CIMMYT,0.7,0.75,0.2,0.95,mixture,CZ15,too few sister lines,
+CZDHL152456,CIMMYT,0.7,0.6,0.1913,0.85,mixture,CZ15,too few sister lines,
+CZDHL154119,CIMMYT,0.8,0.15,0.0605,0.0,cross,CZ15,too few sister lines,
+CZDHL153344,CIMMYT,0.9,0.3,0.1157,0.125,cross,CZ15,too few sister lines,
+CZDHL153374,CIMMYT,0.8,0.3,0.0959,0.3,not resolved,CZ15,too few sister lines,
+CZDHL153426,CIMMYT,1.0,0.75,0.3075,0.0125,cross,CZ15,too few sister lines,
+CZDHL153136,CIMMYT,0.4,0.6,0.0959,1.0,mixture,CZ15,too few sister lines,
+CZDHL153503,CIMMYT,0.3,0.75,0.092,1.0,mixture,CZ15,too few sister lines,
+CZDHL153518,CIMMYT,0.6,0.3,0.0605,0.975,mixture,CZ15,too few sister lines,
+CZDHL153563,CIMMYT,0.3,0.9,0.0978,1.0,mixture,CZ15,too few sister lines,
+CZDHL153614,CIMMYT,0.9,0.15,0.0576,0.0,cross,CZ15,too few sister lines,
+CZDHL153700,CIMMYT,0.9,0.75,0.2557,0.1875,cross,CZ15,too few sister lines,
+CZDHL153710,CIMMYT,1.0,0.9,0.3884,0.025,cross,CZ15,too few sister lines,
+CZDHL153720,CIMMYT,0.7,0.99,0.2765,1.0,mixture,CZ15,too few sister lines,
+CZDHL153780,CIMMYT,0.9,0.45,0.124,0.25,not resolved,CZ15,too few sister lines,
+CZDHL153174,CIMMYT,0.9,0.15,0.0634,0.0,cross,CZ15,too few sister lines,
+CZDHL153858,CIMMYT,0.9,0.9,0.3259,0.7375,not resolved,CZ15,"non-family alleles, source not identified",not resolved
+CZDHL153911,CIMMYT,0.9,0.6,0.2126,0.0625,cross,CZ15,too few sister lines,
+CZDHL153921,CIMMYT,1.0,0.99,0.5182,0.0,cross,CZ15,too few sister lines,
+CZDHL154013,CIMMYT,1.0,0.75,0.3031,0.0125,cross,CZ15,"non-family alleles, source not identified",not resolved
+CZDHL154039,CIMMYT,0.9,0.6,0.2107,0.0625,cross,CZ15,"non-family alleles, source not identified","cross, one selfing"
+CZDHL154817,CIMMYT,0.4,0.99,0.1632,1.0,mixture,CZ15,"non-family alleles, source not identified",not resolved
+CZDHL154820,CIMMYT,0.5,0.9,0.1782,1.0,mixture,CZ15,unclear,
+CZDHL154729,CIMMYT,0.8,0.6,0.1864,0.55,not resolved,CZ15,unclear,
+CZDHL154732,CIMMYT,0.9,0.75,0.2397,0.1625,cross,CZ15,own family only,unselfed cross or equal mixture
+CZDHL154735,CIMMYT,0.9,0.6,0.2218,0.0625,cross,CZ15,own family only,not resolved
+CZDHL154738,CIMMYT,0.8,0.6,0.1738,0.65,not resolved,CZ15,unclear,
+CZDHL154744,CIMMYT,0.5,0.75,0.1584,1.0,mixture,CZ15,unclear,
+CZDHL154713,CIMMYT,0.9,0.99,0.3249,0.8875,mixture,CZ15,"non-family alleles, source not identified","cross, one selfing"
+CZDHL154750,CIMMYT,1.0,0.99,0.3705,0.0625,cross,CZ15,"non-family alleles, source not identified",not resolved
+CZDHL154778,CIMMYT,0.7,0.45,0.1249,0.95,mixture,CZ15,own family only,unequal mixture
+CZDHL154785,CIMMYT,0.8,0.6,0.1811,0.6125,not resolved,CZ15,own family only,unequal mixture
+CZDHL155218,CIMMYT,0.7,0.3,0.0901,0.7625,not resolved,CZ15,unclear,
+CZDHL155226,CIMMYT,1.0,0.99,0.4281,0.0125,cross,CZ15,"non-family alleles, source not identified",not resolved
+CZDHL155229,CIMMYT,0.9,0.9,0.3293,0.7125,not resolved,CZ15,"non-family alleles, source family identified",not resolved
+CZDHL155238,CIMMYT,0.9,0.75,0.2402,0.1625,cross,CZ15,"non-family alleles, source not identified","cross, one selfing"
+CZDHL155239,CIMMYT,0.9,0.3,0.1574,0.1,cross,CZ15,"non-family alleles, source not identified","cross, one selfing"
+CZDHL155204,CIMMYT,0.9,0.3,0.0857,0.0875,cross,CZ15,"non-family alleles, source not identified","cross, two selfings"
+CZDHL155256,CIMMYT,0.2,0.9,0.0751,1.0,mixture,CZ15,"non-family alleles, source not identified",unequal mixture
+CZDHL155257,CIMMYT,0.9,0.99,0.3409,0.75,not resolved,CZ15,"non-family alleles, source family identified",not resolved
+CZDHL155270,CIMMYT,0.9,0.75,0.2765,0.1375,cross,CZ15,"non-family alleles, source family identified","cross, one selfing"
+CZDHL140423,CIMMYT,0.9,0.9,0.3235,0.7375,not resolved,CZ14,too few sister lines,
+CZDHL140426,CIMMYT,0.6,0.45,0.091,1.0,mixture,CZ14,too few sister lines,
+CZDHL140432,CIMMYT,0.9,0.75,0.2692,0.15,cross,CZ14,too few sister lines,
+CZDHL140433,CIMMYT,0.9,0.75,0.2809,0.1375,cross,CZ14,too few sister lines,
+CZDHL140437,CIMMYT,0.8,0.6,0.1787,0.4375,not resolved,CZ14,too few sister lines,
+CZDHL140442,CIMMYT,0.9,0.15,0.0634,0.0,cross,CZ14,too few sister lines,
+CZDHL140446,CIMMYT,0.9,0.75,0.2455,0.1625,cross,CZ14,too few sister lines,
+CZDHL140448,CIMMYT,0.9,0.75,0.2722,0.15,cross,CZ14,too few sister lines,
+CZDHL140462,CIMMYT,0.9,0.9,0.3264,0.7375,not resolved,CZ14,"non-family alleles, source not identified",not resolved
+CZDHL140466,CIMMYT,0.9,0.75,0.2271,0.225,not resolved,CZ14,"non-family alleles, source not identified","cross, one selfing"
+CZDHL140476,CIMMYT,0.9,0.75,0.2571,0.1875,cross,CZ14,"non-family alleles, source not identified","cross, one selfing"
+CZDHL140477,CIMMYT,0.8,0.45,0.1066,0.8375,mixture,CZ14,"non-family alleles, source not identified",not resolved
+CZDHL140484,CIMMYT,0.8,0.9,0.2484,1.0,mixture,CZ14,"non-family alleles, source not identified","cross, one selfing"
+CZDHL140489,CIMMYT,0.9,0.75,0.3128,0.075,cross,CZ14,"non-family alleles, source not identified",not resolved
+CZDHL140490,CIMMYT,0.9,0.75,0.2654,0.1625,cross,CZ14,too few sister lines,
+CZDHL140507,CIMMYT,0.9,0.75,0.2494,0.175,cross,CZ14,"non-family alleles, source not identified","cross, one selfing"
+CZDHL140508,CIMMYT,0.9,0.9,0.3036,0.7375,not resolved,CZ14,"non-family alleles, source not identified",not resolved
+CZDHL140539,CIMMYT,0.8,0.75,0.2276,0.4125,not resolved,CZ14,"non-family alleles, source not identified","cross, one selfing"
+CZDHL153634,CIMMYT,0.8,0.3,0.0649,0.275,not resolved,CZ15,too few sister lines,
+CZDHL154846,CIMMYT,0.8,0.3,0.0973,0.2875,not resolved,CZ15,"non-family alleles, source not identified","cross, two selfings"
+CZDHL154947,CIMMYT,0.8,0.6,0.1894,0.5375,not resolved,CZ15,"non-family alleles, source not identified","cross, one selfing"
+CZDHL154962,CIMMYT,0.9,0.45,0.2077,0.0625,cross,CZ15,"non-family alleles, source not identified","cross, one selfing"
+CZDHL154980,CIMMYT,1.0,0.9,0.3908,0.175,cross,CZ15,"non-family alleles, source family identified",unselfed cross or equal mixture
+CZDHL154999,CIMMYT,1.0,0.75,0.3429,0.0125,cross,CZ15,"non-family alleles, source not identified",not resolved
+CZDHL154853,CIMMYT,1.0,0.9,0.3051,0.425,not resolved,CZ15,"non-family alleles, source not identified",not resolved
+CZDHL155043,CIMMYT,0.9,0.3,0.0702,0.0625,cross,CZ15,"non-family alleles, source family identified","cross, two selfings"
+CZDHL154856,CIMMYT,1.0,0.99,0.4199,0.0125,cross,CZ15,"non-family alleles, source not identified",unselfed cross or equal mixture
+CZDHL155047,CIMMYT,0.9,0.6,0.2383,0.0375,cross,CZ15,"non-family alleles, source not identified",backcross to own family
+CZDHL155060,CIMMYT,0.2,0.99,0.0919,1.0,mixture,CZ15,too few sister lines,
+CZDHL155068,CIMMYT,0.7,0.3,0.0678,0.7125,not resolved,CZ15,"non-family alleles, source not identified","cross, two selfings"
+CZDHL155153,CIMMYT,0.3,0.45,0.0523,1.0,mixture,CZ15,own family only,unequal mixture
+CZDHL155156,CIMMYT,1.0,0.3,0.1133,0.0125,cross,CZ15,"non-family alleles, source not identified","cross, two selfings"
+CZDHL155166,CIMMYT,0.9,0.75,0.278,0.1375,cross,CZ15,"non-family alleles, source not identified",backcross to own family
+CZDHL154876,CIMMYT,1.0,0.45,0.1932,0.0,cross,CZ15,"non-family alleles, source not identified",backcross to own family
+CZDHL154906,CIMMYT,0.9,0.75,0.245,0.1625,cross,CZ15,"non-family alleles, source not identified",not resolved
+CZDHL154915,CIMMYT,0.9,0.6,0.2228,0.0625,cross,CZ15,"non-family alleles, source not identified",backcross to own family
+CKDHL1906954,CIMMYT,0.9,0.6,0.2339,0.05,cross,CK19,"non-family alleles, source not identified","cross, one selfing"
+CKDHL1906983,CIMMYT,0.9,0.75,0.277,0.1375,cross,CK19,"non-family alleles, source not identified","cross, one selfing"
+CKDHL1907008,CIMMYT,0.8,0.99,0.3201,1.0,mixture,CK19,"non-family alleles, source not identified",unequal mixture
+CKDHL1906923,CIMMYT,0.2,0.9,0.0591,1.0,mixture,CK19,unclear,
+CKDHL1906945,CIMMYT,0.3,0.9,0.0964,1.0,mixture,CK19,"non-family alleles, source not identified",unequal mixture
+CKDHL1906897,CIMMYT,0.5,0.9,0.1801,1.0,mixture,CK19,unclear,
+CKDHL1904139,CIMMYT,0.2,0.99,0.092,1.0,mixture,CK19,unclear,
+CKDHL1904141,CIMMYT,0.2,0.75,0.0547,1.0,mixture,CK19,unclear,
+CKDHL1904146,CIMMYT,0.2,0.99,0.061,1.0,mixture,CK19,unclear,
+CKDHL1905537,CIMMYT,1.0,0.99,0.4915,0.0,cross,CK19,too few sister lines,
+CKDHL1904186,CIMMYT,0.6,0.45,0.0891,1.0,mixture,CK19,own family only,unequal mixture
+CKDHL1904053,CIMMYT,0.8,0.6,0.2126,0.375,not resolved,CK19,unclear,
+CKDHL1904064,CIMMYT,0.9,0.75,0.2508,0.175,cross,CK19,"non-family alleles, source not identified","cross, one selfing"
+CKDHL1801177,CIMMYT,0.5,0.9,0.1768,1.0,mixture,CK18,too few sister lines,
+CKDHL1907247,CIMMYT,0.4,0.45,0.06,1.0,mixture,CK19,own family only,unequal mixture
+CKDHL1907248,CIMMYT,0.9,0.45,0.1545,0.25,not resolved,CK19,own family only,unselfed cross or equal mixture
+CKDHL1907305,CIMMYT,0.3,0.99,0.1254,1.0,mixture,CK19,"non-family alleles, source family identified",unequal mixture
+CKDHL1907355,CIMMYT,0.2,0.99,0.0663,1.0,mixture,CK19,"non-family alleles, source family identified",unequal mixture
+CKDHL1801026,CIMMYT,0.4,0.99,0.1385,1.0,mixture,CK18,"non-family alleles, source not identified",not resolved
+CKDHL1801024,CIMMYT,0.6,0.9,0.2257,1.0,mixture,CK18,"non-family alleles, source family identified",not resolved
+CKDHL1801050,CIMMYT,0.4,0.99,0.1545,1.0,mixture,CK18,"non-family alleles, source not identified",unequal mixture
+CKDHL1800843,CIMMYT,0.8,0.45,0.1477,0.7375,not resolved,CK18,own family only,not resolved
+CKDHL190737,CIMMYT,0.2,0.75,0.0533,1.0,mixture,CK19,own family only,unequal mixture
+CKDHL190775,CIMMYT,0.2,0.75,0.0542,1.0,mixture,CK19,own family only,unequal mixture
+CKDHL190788,CIMMYT,0.7,0.99,0.2697,1.0,mixture,CK19,"non-family alleles, source family identified",not resolved
+CKDHL1906258,CIMMYT,0.9,0.75,0.2746,0.15,cross,CK19,too few sister lines,
+CKDHL1906270,CIMMYT,1.0,0.99,0.4213,0.0,cross,CK19,"non-family alleles, source not identified",unselfed cross or equal mixture
+CKDHL1906273,CIMMYT,1.0,0.6,0.2087,0.0125,cross,CK19,too few sister lines,
+CKDHL1906284,CIMMYT,0.9,0.75,0.2828,0.1375,cross,CK19,too few sister lines,
+CKDHL1906298,CIMMYT,0.8,0.99,0.3148,1.0,mixture,CK19,too few sister lines,
+CKDHL1906301,CIMMYT,0.9,0.9,0.2983,0.7375,not resolved,CK19,too few sister lines,
+CKDHL1905963,CIMMYT,1.0,0.9,0.3341,0.0625,cross,CK19,too few sister lines,
+CKDHL1905968,CIMMYT,0.9,0.75,0.2276,0.225,not resolved,CK19,too few sister lines,
+CKDHL1907983,CIMMYT,0.9,0.3,0.1066,0.1125,cross,CK19,own family only,not resolved
+CKDHL1906643,CIMMYT,1.0,0.9,0.4044,0.025,cross,CK19,"non-family alleles, source not identified",unselfed cross or equal mixture
+CKDHL1906714,CIMMYT,0.3,0.9,0.1128,1.0,mixture,CK19,"non-family alleles, source family identified",unequal mixture
+CKDHL1906763,CIMMYT,1.0,0.45,0.1327,0.0375,cross,CK19,own family only,unselfed cross or equal mixture
+CKDHL1906769,CIMMYT,0.2,0.9,0.0596,1.0,mixture,CK19,"non-family alleles, source family identified","cross, two selfings"
+CKDHL1906832,CIMMYT,1.0,0.75,0.3293,0.0125,cross,CK19,"non-family alleles, source not identified","cross, one selfing"
+CKDHL1906845,CIMMYT,0.2,0.9,0.0625,1.0,mixture,CK19,unclear,
+CKDHL1906850,CIMMYT,0.8,0.75,0.2499,0.35,not resolved,CK19,"non-family alleles, source not identified","cross, one selfing"
+CKDHL1906892,CIMMYT,0.2,0.9,0.0702,1.0,mixture,CK19,unclear,
+CKDHL1906423,CIMMYT,0.4,0.45,0.0576,1.0,mixture,CK19,own family only,unequal mixture
+CKDHL1906449,CIMMYT,1.0,0.45,0.1264,0.025,cross,CK19,own family only,not resolved
+CKDHL1906464,CIMMYT,1.0,0.9,0.337,0.0625,cross,CK19,too few sister lines,
+CKDHL1906488,CIMMYT,0.3,0.75,0.0915,1.0,mixture,CK19,"non-family alleles, source not identified",unequal mixture
+CKDHL1906528,CIMMYT,1.0,0.3,0.1283,0.0,cross,CK19,own family only,not resolved
+CKDHL1906561,CIMMYT,0.3,0.45,0.0542,1.0,mixture,CK19,own family only,unequal mixture
+CKDHL1906563,CIMMYT,0.8,0.99,0.3031,1.0,mixture,CK19,"non-family alleles, source not identified",unequal mixture
+CKDHL1906588,CIMMYT,0.7,0.99,0.2736,1.0,mixture,CK19,"non-family alleles, source family identified",unequal mixture
+CKDHL1906600,CIMMYT,1.0,0.9,0.3264,0.15,cross,CK19,too few sister lines,
+CKDHL1907722,CIMMYT,0.8,0.9,0.2901,1.0,mixture,CK19,too few sister lines,
+CKDHL1907737,CIMMYT,0.2,0.9,0.062,1.0,mixture,CK19,unclear,
+CKDHL1907772,CIMMYT,0.6,0.9,0.2189,1.0,mixture,CK19,"non-family alleles, source family identified",unequal mixture
+CKDHL1907367,CIMMYT,0.4,0.9,0.1361,1.0,mixture,CK19,"non-family alleles, source family identified",unequal mixture
+CKDHL1907382,CIMMYT,0.7,0.9,0.2441,1.0,mixture,CK19,"non-family alleles, source family identified",unequal mixture
+CKDHL1907417,CIMMYT,0.3,0.9,0.0949,1.0,mixture,CK19,unclear,
+CKDHL1907434,CIMMYT,0.1,0.99,0.0513,1.0,mixture,CK19,unclear,
+CKDHL1907461,CIMMYT,1.0,0.9,0.3458,0.0625,cross,CK19,"non-family alleles, source family identified",not resolved
+CKDHL1907466,CIMMYT,1.0,0.3,0.124,0.0,cross,CK19,own family only,unselfed cross or equal mixture
+CKDHL1907471,CIMMYT,0.3,0.75,0.0852,1.0,mixture,CK19,unclear,
+CKDHL1907817,CIMMYT,0.8,0.15,0.0891,0.0125,cross,CK19,own family only,not resolved
+CKDHL1907822,CIMMYT,0.3,0.99,0.124,1.0,mixture,CK19,"non-family alleles, source family identified",unequal mixture
+CKDHL1907863,CIMMYT,1.0,0.9,0.4126,0.025,cross,CK19,"non-family alleles, source not identified",unselfed cross or equal mixture
+CKDHL1908244,CIMMYT,0.2,0.99,0.0659,1.0,mixture,CK19,unclear,
+CKDHL1908256,CIMMYT,0.1,0.99,0.0513,1.0,mixture,CK19,unclear,
+CKDHL1908257,CIMMYT,1.0,0.45,0.1579,0.0125,cross,CK19,own family only,unselfed cross or equal mixture
+CKDHL1908308,CIMMYT,0.8,0.75,0.2199,0.4875,not resolved,CK19,"non-family alleles, source not identified","cross, one selfing"
+CKDHL190234,CIMMYT,0.8,0.75,0.2363,0.3875,not resolved,CK19,too few sister lines,
+CKDHL192186,CIMMYT,0.6,0.99,0.2383,1.0,mixture,CK19,"non-family alleles, source family identified",unequal mixture
+CKDHL192187,CIMMYT,0.9,0.99,0.3341,0.875,mixture,CK19,"non-family alleles, source not identified",unequal mixture
+CKDHL192993,CIMMYT,0.9,0.75,0.2363,0.1875,cross,CK19,too few sister lines,
+CKDHL192489,CIMMYT,1.0,0.45,0.1734,0.0125,cross,CK19,"non-family alleles, source not identified","cross, one selfing"
+CKDHL192583,CIMMYT,1.0,0.9,0.3608,0.0375,cross,CK19,too few sister lines,
+CKDHL192598,CIMMYT,0.2,0.9,0.0571,1.0,mixture,CK19,unclear,
+CKDHL192601,CIMMYT,1.0,0.45,0.1332,0.025,cross,CK19,too few sister lines,
+CKDHL192602,CIMMYT,0.9,0.6,0.2063,0.1,cross,CK19,too few sister lines,
+CKDHL192624,CIMMYT,0.4,0.99,0.1646,1.0,mixture,CK19,"non-family alleles, source not identified",unequal mixture
+CKDHL192647,CIMMYT,0.2,0.99,0.0857,1.0,mixture,CK19,"non-family alleles, source not identified",unequal mixture
+CKDHL1907667,CIMMYT,0.3,0.99,0.1007,1.0,mixture,CK19,"non-family alleles, source family identified",unequal mixture
+CKDHL190288,CIMMYT,0.2,0.99,0.0722,1.0,mixture,CK19,"non-family alleles, source not identified",unequal mixture
+DHL266pop1,WACCI,0.7,0.9,0.2394,1.0,mixture,Pop5,,
+DHL5pop2,WACCI,0.3,0.75,0.0837,1.0,mixture,Pop2,,
+DHL276pop2,WACCI,0.8,0.9,0.2949,0.8625,mixture,Pop2,,
+DHL134pop1,WACCI,0.8,0.75,0.2273,0.575,not resolved,Pop5,,
+DHL39pop2,WACCI,0.9,0.99,0.3291,0.2875,not resolved,Pop2,,
+DHL60pop3,WACCI,1.0,0.99,0.3632,0.0,cross,Pop3,,
+DHL111pop3,WACCI,0.9,0.99,0.3277,0.3625,not resolved,Pop3,,
+DHL58pop4,WACCI,0.7,0.75,0.2049,0.85,mixture,Pop4,,
+DHL13pop5,WACCI,0.3,0.99,0.0999,1.0,mixture,Pop5,,
+DHL47pop5,WACCI,0.2,0.99,0.082,1.0,mixture,Pop4,,
+DHL147pop5,WACCI,0.6,0.99,0.2202,1.0,mixture,Pop2,,
+DHL69pop4,WACCI,0.2,0.99,0.0665,1.0,mixture,Pop4,,
+DHL130pop5,WACCI,0.3,0.99,0.114,1.0,mixture,Pop3,,
+DHL103pop5,WACCI,0.5,0.99,0.1763,1.0,mixture,Pop5,,
+DHL71pop4,WACCI,0.2,0.99,0.0624,1.0,mixture,Pop4,,
+DHL104pop5,WACCI,0.8,0.99,0.2911,0.925,mixture,Pop5,,
+DHL143pop5,WACCI,0.3,0.99,0.1224,1.0,mixture,Pop5,,
+DHL134pop2,WACCI,0.2,0.9,0.0723,1.0,mixture,Pop2,,
+DHL120pop5,WACCI,0.9,0.99,0.3286,0.3125,not resolved,Pop2,,
+DHL8Pop2,WACCI,0.2,0.99,0.0691,1.0,mixture,Pop2,,
+DHL222pop2,WACCI,0.3,0.99,0.097,1.0,mixture,Pop2,,
+DHL9pop3,WACCI,0.2,0.99,0.0868,1.0,mixture,Pop3,,
+DHL34pop1,WACCI,1.0,0.99,0.3516,0.025,cross,Pop3,,
+TZdEEI13,IITA,0.7,0.45,0.1114,0.5375,not resolved,,,
+TZdEEI4,IITA,0.7,0.45,0.122,0.4625,not resolved,,,
+TZdEEI7,IITA,0.2,0.9,0.0629,1.0,mixture,,,
+TZEEI100,IITA,0.8,0.45,0.1125,0.2375,not resolved,,,
+TZEEI114,IITA,0.8,0.75,0.228,0.2125,not resolved,,,
+TZEEI419,IITA,0.9,0.3,0.0653,0.0125,cross,,,
+TZEEI60,IITA,0.8,0.6,0.1965,0.275,not resolved,,,
+TZEEI63,IITA,0.9,0.75,0.28,0.0125,cross,,,
+TZEEI64,IITA,0.9,0.45,0.1608,0.025,cross,,,
+TZEEI67,IITA,0.6,0.45,0.091,0.825,mixture,,,
+TZEEI69,IITA,1.0,0.15,0.0515,0.0,cross,,,
+TZEEI73,IITA,0.5,0.45,0.0879,0.925,mixture,,,
+TZEEI76,IITA,0.8,0.45,0.0972,0.275,not resolved,,,
+TZEEI78,IITA,0.8,0.6,0.1637,0.325,not resolved,,,
+TZEEI79,IITA,0.9,0.9,0.3198,0.575,not resolved,,,
+TZEEI80,IITA,0.8,0.45,0.1285,0.225,not resolved,,,
+TZEEI81,IITA,0.7,0.3,0.0647,0.325,not resolved,,,
+TZEEI82,IITA,0.7,0.45,0.1302,0.45,not resolved,,,
+TZEEI83,IITA,0.6,0.3,0.0512,0.4875,not resolved,,,
+TZEEI86,IITA,0.7,0.45,0.1097,0.525,not resolved,,,
+TZEEI88,IITA,0.8,0.9,0.237,1.0,mixture,,,
+TZEEI90,IITA,0.9,0.3,0.0812,0.0,cross,,,
+TZEEI94,IITA,0.9,0.99,0.3105,0.925,mixture,,,
+TZEEI95,IITA,0.6,0.3,0.0505,0.4875,not resolved,,,
+TZEEI99,IITA,1.0,0.99,0.3569,0.0125,cross,,,
+TZEEIOR108,IITA,0.8,0.9,0.251,1.0,mixture,,,
+TZEEIOR139,IITA,1.0,0.9,0.3531,0.0125,cross,,,
+TZEEIOR161,IITA,0.8,0.6,0.1638,0.3375,not resolved,,,
+TZEEIOR167,IITA,1.0,0.99,0.4888,0.0,cross,,,
+TZEEIOR197,IITA,0.8,0.15,0.0589,0.0125,cross,,,
+TZEEIOR202,IITA,0.8,0.45,0.1475,0.2,not resolved,,,
+TZEEIOR203,IITA,0.9,0.15,0.059,0.0,cross,,,
+TZEEIOR221,IITA,0.7,0.9,0.2314,1.0,mixture,,,
+TZEEIOR288,IITA,0.8,0.3,0.0903,0.075,cross,,,
+TZEEIOR29,IITA,0.7,0.3,0.0633,0.3,not resolved,,,
+TZEEIOR299,IITA,1.0,0.3,0.0856,0.0,cross,,,
+TZEEIOR304,IITA,0.8,0.6,0.1852,0.325,not resolved,,,
+TZEEIOR306,IITA,0.9,0.3,0.1101,0.0125,cross,,,
+TZEEIOR311,IITA,0.8,0.6,0.1599,0.325,not resolved,,,
+TZEEIOR314,IITA,0.6,0.3,0.0564,0.4875,not resolved,,,
+TZEEIOR321,IITA,0.8,0.3,0.0684,0.1,cross,,,
+TZEEIOR329,IITA,0.8,0.45,0.1164,0.2375,not resolved,,,
+TZEEIOR330,IITA,0.8,0.45,0.1297,0.2125,not resolved,,,
+TZEEIOR339,IITA,0.6,0.3,0.0505,0.4875,not resolved,,,
+TZEEIOR344,IITA,0.6,0.3,0.0566,0.4875,not resolved,,,
+TZEEIOR35,IITA,0.7,0.6,0.1947,0.5375,not resolved,,,
+TZEEIOR373,IITA,0.6,0.45,0.0929,0.8125,mixture,,,
+TZEEIOR38,IITA,1.0,0.99,0.3866,0.0,cross,,,
+TZEEIOR380,IITA,0.6,0.3,0.0623,0.475,not resolved,,,
+TZEEIOR392,IITA,0.7,0.3,0.0646,0.325,not resolved,,,
+TZEEIOR405,IITA,0.7,0.45,0.1151,0.5125,not resolved,,,
+TZEEIOR42,IITA,0.8,0.3,0.0731,0.1125,cross,,,
+TZEEIOR45,IITA,0.8,0.15,0.057,0.0125,cross,,,
+TZEEIOR458,IITA,0.4,0.45,0.069,0.975,mixture,,,
+TZEEIOR460,IITA,0.3,0.6,0.0634,1.0,mixture,,,
+TZEEIOR463,IITA,0.7,0.99,0.267,1.0,mixture,,,
+TZEEIOR464,IITA,0.8,0.75,0.2264,0.225,not resolved,,,
+TZEEIOR481,IITA,0.8,0.6,0.1325,0.525,not resolved,,,
+TZEEIOR500,IITA,0.9,0.6,0.1873,0.025,cross,,,
+TZEEIOR504,IITA,0.8,0.45,0.1142,0.25,not resolved,,,
+TZEEIOR505,IITA,0.7,0.3,0.0793,0.325,not resolved,,,
+TZEEIOR507,IITA,0.7,0.3,0.058,0.3375,not resolved,,,
+TZEEIOR513,IITA,0.8,0.45,0.1079,0.275,not resolved,,,
+TZEEIOR523,IITA,0.4,0.75,0.117,1.0,mixture,,,
+TZEEIOR529,IITA,0.7,0.45,0.0913,0.5625,not resolved,,,
+TZEEIOR540,IITA,0.7,0.45,0.0988,0.5625,not resolved,,,
+TZEEIOR76,IITA,0.9,0.45,0.1589,0.025,cross,,,
+TZEEIOR99,IITA,0.9,0.15,0.0683,0.0,cross,,,
+TZEEIORQ26,IITA,0.3,0.45,0.0522,0.9875,mixture,,,
+TZEEQI352,IITA,0.9,0.9,0.3021,0.6,not resolved,,,
+TZEEQI356,IITA,0.7,0.9,0.2303,1.0,mixture,,,
+TZEEQI371,IITA,1.0,0.9,0.3241,0.025,cross,,,
+TZEEQI403,IITA,0.9,0.9,0.2932,0.625,not resolved,,,
+TZEEIOR279,IITA,0.9,0.45,0.1531,0.0125,cross,,,
+TZEEI176,IITA,0.8,0.9,0.26,1.0,mixture,,,
+TZEEI203,IITA,0.9,0.9,0.2921,0.65,not resolved,,,
+TZdEEI6,IITA,0.7,0.3,0.0706,0.3,not resolved,,,
+TZEEI138,IITA,0.9,0.15,0.0504,0.0,cross,,,
+TZEEI153,IITA,0.8,0.15,0.0641,0.0125,cross,,,
+TZEEI161,IITA,0.4,0.75,0.1077,1.0,mixture,,,
+TZEEI165,IITA,0.6,0.3,0.0547,0.4875,not resolved,,,
+TZEEI166,IITA,0.8,0.3,0.0687,0.1,cross,,,
+TZEEI191,IITA,0.8,0.3,0.0691,0.1,cross,,,
+TZEEI427,IITA,0.8,0.75,0.2192,0.25,not resolved,,,
+TZEEI438,IITA,0.2,0.75,0.0564,1.0,mixture,,,
+TZEEI448,IITA,0.3,0.6,0.0741,1.0,mixture,,,
+TZEEI449,IITA,0.9,0.6,0.2161,0.025,cross,,,
+TZEEI455,IITA,0.6,0.45,0.0959,0.8125,mixture,,,
+TZEEI461,IITA,0.9,0.9,0.2816,0.6125,not resolved,,,
+TZEEI469,IITA,0.7,0.6,0.1497,0.85,mixture,,,
+TZEEI472,IITA,0.6,0.9,0.1931,1.0,mixture,,,
+TZEEI473,IITA,0.7,0.45,0.1117,0.525,not resolved,,,
+TZEEI481,IITA,0.5,0.6,0.0893,1.0,mixture,,,
+TZEEI483,IITA,0.4,0.45,0.0685,0.975,mixture,,,
+TZEEI487,IITA,1.0,0.3,0.0626,0.0,cross,,,
+TZEEI488,IITA,0.8,0.3,0.0642,0.1125,cross,,,
+TZEEI490,IITA,0.4,0.75,0.1033,1.0,mixture,,,
+TZEEI491,IITA,0.4,0.9,0.122,1.0,mixture,,,
+TZEEI492,IITA,0.6,0.6,0.1342,0.975,mixture,,,
+TZEEI494,IITA,0.8,0.45,0.1334,0.2125,not resolved,,,
+TZEEI497,IITA,0.3,0.6,0.0667,1.0,mixture,,,
+TZEEI502,IITA,0.8,0.15,0.0538,0.0125,cross,,,
+TZEEI503,IITA,0.8,0.45,0.1386,0.2,not resolved,,,
+TZEEI505,IITA,0.7,0.75,0.2044,0.8,not resolved,,,
+TZEEI506,IITA,0.4,0.75,0.1058,1.0,mixture,,,
+TZEEI507,IITA,0.4,0.6,0.0809,1.0,mixture,,,
+TZEEI509,IITA,1.0,0.99,0.3568,0.0125,cross,,,
+TZEEI513,IITA,0.6,0.3,0.0798,0.4625,not resolved,,,
+TZEEI518,IITA,0.8,0.3,0.0797,0.0875,cross,,,
+TZEEI519,IITA,0.7,0.3,0.0554,0.325,not resolved,,,
+TZEEI520,IITA,0.6,0.15,0.0544,0.45,not resolved,,,
+TZEEI525,IITA,0.4,0.9,0.1268,1.0,mixture,,,
+TZEEI454,IITA,0.8,0.45,0.1546,0.15,cross,,,
+TZEEIORQ74,IITA,0.9,0.75,0.2806,0.1375,cross,,,
+TZEEIOR312,IITA,0.8,0.15,0.0623,0.0125,cross,,,
+TZEEI489,IITA,0.4,0.75,0.1042,1.0,mixture,,,
+TZEEIOR317,IITA,0.9,0.9,0.2927,0.6375,not resolved,,,
+TZEEIOR318,IITA,0.8,0.6,0.1526,0.375,not resolved,,,
+TZEEIOR337,IITA,0.7,0.75,0.1971,0.8,not resolved,,,
+TZEEIOR341,IITA,0.6,0.6,0.1494,0.9875,mixture,,,
+TZEEIOR348,IITA,0.6,0.45,0.0653,0.85,mixture,,,
+TZEEIOR358,IITA,1.0,0.99,0.3561,0.025,cross,,,
+TZEEIOR360,IITA,0.7,0.3,0.073,0.3125,not resolved,,,
+TZEEIOR363,IITA,0.9,0.6,0.1715,0.025,cross,,,
+TZEEIOR374,IITA,1.0,0.99,0.4141,0.0,cross,,,
+TZEEIOR387,IITA,0.5,0.99,0.1748,1.0,mixture,,,
+TZEEIOR401,IITA,0.4,0.45,0.0591,0.9625,mixture,,,
+TZEEIOR404,IITA,0.9,0.75,0.2706,0.0125,cross,,,
+TZEEIOR411,IITA,0.7,0.3,0.0596,0.325,not resolved,,,
+TZEEIOR418,IITA,0.9,0.45,0.1586,0.025,cross,,,
+TZEEIOR439,IITA,0.8,0.6,0.1733,0.3625,not resolved,,,
+TZEEIOR441,IITA,0.7,0.3,0.0756,0.325,not resolved,,,
+TZEEIOR442,IITA,0.5,0.6,0.0817,1.0,mixture,,,
+TZEEIOR468,IITA,0.8,0.3,0.0876,0.075,cross,,,
+TZEEIOR498,IITA,0.7,0.45,0.0844,0.5625,not resolved,,,
+TZEEIOR512,IITA,0.6,0.45,0.106,0.8,not resolved,,,
+TZEEIOR521,IITA,0.8,0.6,0.1815,0.325,not resolved,,,
+TZEEIOR533,IITA,0.7,0.99,0.2479,1.0,mixture,,,
+TZEEIOR543,IITA,0.8,0.75,0.2433,0.125,cross,,,
+TZEEIOR182,IITA,0.5,0.9,0.1623,1.0,mixture,,,
+TZEEIOR204,IITA,0.2,0.99,0.0781,1.0,mixture,,,
+TZEEIOR36,IITA,0.4,0.9,0.1225,1.0,mixture,,,
+TZEEIOR48,IITA,1.0,0.15,0.0558,0.0,cross,,,
+TZEEIOR63,IITA,0.3,0.99,0.1031,1.0,mixture,,,
+TZEEIOR81,IITA,0.9,0.15,0.0519,0.0,cross,,,
+TZEEIOR83,IITA,0.9,0.15,0.0677,0.0,cross,,,
+TZEEIOR84,IITA,0.9,0.15,0.0528,0.0,cross,,,
+TZEEIOR93,IITA,0.8,0.3,0.0781,0.0875,cross,,,
+TZEEIOR110,IITA,0.7,0.3,0.0745,0.325,not resolved,,,
+TZEEIOR119,IITA,0.8,0.15,0.0501,0.0125,cross,,,
+TZEEIOR121,IITA,0.4,0.75,0.1138,1.0,mixture,,,
+TZEEIOR129,IITA,0.8,0.3,0.0569,0.1125,cross,,,
+TZEEIOR316,IITA,0.4,0.6,0.1037,1.0,mixture,,,
+TZEEIOR331,IITA,0.7,0.45,0.1162,0.5125,not resolved,,,
+TZEEIOR333,IITA,0.7,0.3,0.0626,0.3,not resolved,,,
+TZEEIOR347,IITA,0.8,0.75,0.1895,0.475,not resolved,,,
+TZEEIOR350,IITA,1.0,0.99,0.3358,0.075,cross,,,
+TZEEIOR355,IITA,0.8,0.6,0.1769,0.3625,not resolved,,,
+TZEEIOR364,IITA,0.6,0.6,0.1185,1.0,mixture,,,
+TZEEIOR385,IITA,0.8,0.6,0.1505,0.4,not resolved,,,
+TZdEI24,IITA,0.6,0.99,0.2166,1.0,mixture,,,
+TZdEI37,IITA,0.5,0.99,0.1833,1.0,mixture,,,
+TZdEI40,IITA,0.9,0.45,0.1626,0.025,cross,,,
+TZdEI68,IITA,0.2,0.9,0.0689,1.0,mixture,,,
+TZEI10,IITA,0.5,0.45,0.0946,0.925,mixture,,,
+TZEI120,IITA,0.7,0.3,0.0526,0.3375,not resolved,,,
+TZEI11,IITA,0.5,0.45,0.0713,0.9125,mixture,,,
+TZEI124,IITA,0.9,0.6,0.1906,0.025,cross,,,
+TZEI129,IITA,0.8,0.6,0.1621,0.325,not resolved,,,
+TZEI13,IITA,0.5,0.45,0.0735,0.9125,mixture,,,
+TZEI135,IITA,0.6,0.6,0.1245,0.975,mixture,,,
+TZEI146,IITA,0.7,0.3,0.0834,0.325,not resolved,,,
+TZEI157,IITA,0.5,0.6,0.1255,1.0,mixture,,,
+TZEI161,IITA,0.3,0.6,0.0591,1.0,mixture,,,
+TZEI17,IITA,0.9,0.99,0.3257,0.5125,not resolved,,,
+TZEI128,IITA,0.6,0.99,0.2298,1.0,mixture,,,
+TZEI175,IITA,0.6,0.6,0.1249,0.975,mixture,,,
+TZEI177,IITA,0.9,0.45,0.1034,0.1,cross,,,
+TZEI182,IITA,0.6,0.45,0.1214,0.8125,mixture,,,
+TZEI23,IITA,0.4,0.45,0.0569,0.9625,mixture,,,
+TZEI24,IITA,0.7,0.75,0.1895,0.7875,not resolved,,,
+TZEI25,IITA,0.6,0.3,0.0637,0.475,not resolved,,,
+TZEI2877,IITA,0.7,0.15,0.0515,0.2375,not resolved,,,
+TZEI2885,IITA,0.9,0.3,0.0998,0.0,cross,,,
+TZEI2908,IITA,0.5,0.9,0.1771,1.0,mixture,,,
+TZEI2909,IITA,1.0,0.99,0.3984,0.0,cross,,,
+TZEI2916,IITA,0.2,0.99,0.077,1.0,mixture,,,
+TZEI417,IITA,0.8,0.3,0.0821,0.0875,cross,,,
+TZEI450,IITA,1.0,0.3,0.0756,0.0,cross,,,
+TZEI465,IITA,0.9,0.15,0.0516,0.0,cross,,,
+TZEI475,IITA,0.9,0.3,0.0868,0.0,cross,,,
+TZEI483,IITA,0.5,0.3,0.0684,0.8,not resolved,,,
+TZEI496,IITA,0.8,0.15,0.06,0.0125,cross,,,
+TZEI544,IITA,0.2,0.6,0.0524,1.0,mixture,,,
+TZEI8,IITA,0.8,0.6,0.1811,0.325,not resolved,,,
+TZEIOR51,IITA,0.2,0.9,0.0736,1.0,mixture,,,
+TZEIOR530,IITA,0.7,0.6,0.146,0.85,mixture,,,
+TZEIOR55,IITA,0.4,0.6,0.0755,1.0,mixture,,,
+TZEIOR653,IITA,0.9,0.9,0.2822,0.6125,not resolved,,,
+TZEIOR9,IITA,0.7,0.3,0.0576,0.3375,not resolved,,,
+TZEIORQ29,IITA,0.3,0.99,0.1214,1.0,mixture,,,
+TZEIORQ60,IITA,1.0,0.9,0.3424,0.0125,cross,,,
+TZEQI74,IITA,0.2,0.99,0.0761,1.0,mixture,,,
+TZEQI91,IITA,0.7,0.3,0.0833,0.325,not resolved,,,
+TZEI2938,IITA,0.3,0.9,0.0911,1.0,mixture,,,
+TZEI2957,IITA,0.9,0.45,0.1043,0.1,cross,,,
+TZEI2958,IITA,0.7,0.45,0.0883,0.5625,not resolved,,,
+TZEI2973,IITA,0.8,0.45,0.1067,0.275,not resolved,,,
+TZEI2977,IITA,0.8,0.15,0.0543,0.0125,cross,,,
+TZEI2980,IITA,0.8,0.3,0.0787,0.0875,cross,,,
+TZEI3003,IITA,0.8,0.3,0.1083,0.075,cross,,,
+TZEI3004,IITA,0.9,0.3,0.0979,0.0,cross,,,
+TZEI3010,IITA,0.9,0.9,0.2754,0.6125,not resolved,,,
+TZEI3041,IITA,0.8,0.45,0.1316,0.2125,not resolved,,,
+TZdEI18,IITA,1.0,0.99,0.4191,0.0,cross,,,
+TZdEI22,IITA,0.3,0.75,0.0831,1.0,mixture,,,
+TZdEI29,IITA,0.9,0.99,0.3267,0.5,not resolved,,,
+TZEQI72,IITA,0.8,0.45,0.1241,0.2375,not resolved,,,
+TZEQI73,IITA,0.9,0.75,0.2433,0.025,cross,,,
+TZEQI79,IITA,0.8,0.45,0.1268,0.2375,not resolved,,,
+TZEIOR329,IITA,0.8,0.75,0.2109,0.3,not resolved,,,
+TZEIOR336,IITA,0.7,0.3,0.0716,0.3,not resolved,,,
+TZEIOR337,IITA,0.8,0.3,0.0883,0.0875,cross,,,
+TZEIOR338,IITA,0.8,0.3,0.069,0.1,cross,,,
+TZEIOR339,IITA,0.7,0.3,0.0627,0.3,not resolved,,,
+TZEIOR361,IITA,0.8,0.9,0.2606,1.0,mixture,,,
+TZEIOR362,IITA,0.8,0.6,0.1789,0.3375,not resolved,,,
+TZEIOR372,IITA,1.0,0.05,0.0512,0.0,cross,,,
+TZEIOR396,IITA,0.8,0.15,0.053,0.0125,cross,,,
+TZEIOR405,IITA,0.3,0.75,0.0861,1.0,mixture,,,
+TZEIOR416,IITA,0.9,0.15,0.054,0.0,cross,,,
+TZEIOR419,IITA,0.8,0.3,0.0658,0.1,cross,,,
+TZEIOR428,IITA,0.9,0.75,0.289,0.0125,cross,,,
+TZEIOR429,IITA,0.8,0.6,0.1491,0.4125,not resolved,,,
+TZEIOR435C,IITA,0.2,0.9,0.0654,1.0,mixture,,,
+TZEIOR436C,IITA,0.2,0.99,0.0742,1.0,mixture,,,
+TZEIOR442,IITA,0.8,0.9,0.2762,1.0,mixture,,,
+TZEIOR445,IITA,0.8,0.15,0.0555,0.0125,cross,,,
+TZEIOR447,IITA,0.9,0.45,0.1339,0.025,cross,,,
+TZEIOR452,IITA,0.6,0.45,0.0899,0.825,mixture,,,
+TZEIOR453,IITA,0.2,0.9,0.0564,1.0,mixture,,,
+TZEIOR456,IITA,0.7,0.9,0.2438,1.0,mixture,,,
+TZEIOR459,IITA,0.9,0.9,0.2883,0.6375,not resolved,,,
+TZEIOR614,IITA,0.7,0.6,0.1422,0.875,mixture,,,
+TZEIOR620,IITA,0.7,0.45,0.0979,0.55,not resolved,,,
+TZEIOR635,IITA,0.8,0.45,0.1371,0.2,not resolved,,,
+TZEIOR637,IITA,0.7,0.75,0.1748,0.8375,mixture,,,
+TZEIOR436A,IITA,0.9,0.9,0.2943,0.625,not resolved,,,
+TZEIOR442A,IITA,0.2,0.99,0.0826,1.0,mixture,,,
+TZEIOR445A,IITA,0.8,0.3,0.0717,0.1,cross,,,
+TZEIOR447A,IITA,0.8,0.45,0.1373,0.2,not resolved,,,
+TZEIOR436B,IITA,0.9,0.9,0.2943,0.625,not resolved,,,
+TZEIOR442B,IITA,0.2,0.99,0.0826,1.0,mixture,,,
+TZEIOR445B,IITA,0.8,0.3,0.0717,0.1,cross,,,
+TZEIOR447B,IITA,0.8,0.45,0.1373,0.2,not resolved,,,

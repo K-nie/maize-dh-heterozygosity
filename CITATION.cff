@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite them as below."
+title: "Data and code: heterozygosity in tropical maize doubled haploid lines"
+version: 1.0.0
+date-released: 2026-12-26
+doi: 10.5281/zenodo.25670804
+license: MIT
+repository-code: "https://github.com/K-nie/maize-dh-heterozygosity"
+authors:
+  - family-names: Narh-Madey
+    given-names: Benjamin
+    orcid: "https://orcid.org/0000-0002-6422-2521"
+    email: narhmadey@wisc.edu
+    affiliation: "West Africa Centre for Crop Improvement, University of Ghana; Laboratory of Genetics, Wisconsin Energy Institute, J.F. Crow Institute for the Study of Evolution, University of Wisconsin–Madison"
+  - family-names: Abu
+    given-names: Pearl
+    orcid: "https://orcid.org/0000-0002-3786-9485"
+    affiliation: "West Africa Centre for Crop Improvement, University of Ghana"
+  - family-names: Ehemba
+    given-names: Georgina Lala
+    orcid: "https://orcid.org/0000-0002-2654-1417"
+    affiliation: "Institut Sénégalais de Recherches Agricoles, Senegal"
+  - family-names: Ankamah-Yeboah
+    given-names: Theresa
+    orcid: "https://orcid.org/0000-0002-1354-3747"
+    affiliation: "West Africa Centre for Crop Improvement, University of Ghana"
+  - family-names: Ofori Appiah
+    given-names: Patrick
+    affiliation: "Department of Crop Science, University of Ghana"
+  - family-names: Kwakye
+    given-names: Comfort Frimpomaa
+    affiliation: "West Africa Centre for Crop Improvement, University of Ghana"
+  - family-names: Danso
+    given-names: Benjamin Aboagye
+    orcid: "https://orcid.org/0000-0002-0171-4676"
+    affiliation: "Department of Crop and Soil Sciences Education, University of Skills Training and Entrepreneurial Development, Ghana"
+  - family-names: Amegashie
+    given-names: Andrew
+    affiliation: "West Africa Centre for Crop Improvement, University of Ghana"
+  - family-names: Mensah
+    given-names: Precious Fiifi Archibald
+    affiliation: "West Africa Centre for Crop Improvement, University of Ghana"
+  - family-names: Nelimor
+    given-names: Charles
+    orcid: "https://orcid.org/0000-0001-5112-4917"
+    affiliation: "CSIR-Savanna Agricultural Research Institute, Ghana"
+keywords:
+  - maize
+  - doubled haploid
+  - heterozygosity
+  - genetic purity
+  - genomic selection

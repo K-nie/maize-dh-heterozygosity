@@ -1,0 +1,8 @@
+"question","test","p"
+"Share above 5% differs among CIMMYT, WACCI and IITA","chi-square",0.626757425533436
+"Heterozygosity distribution differs among the three sets","Kruskal-Wallis",2.69720992277355e-185
+"Share above 5% differs among CIMMYT series","likelihood-ratio test, logistic mixed model",1.36042955463402e-11
+"Heterozygous CIMMYT lines cluster in batches of 25","permutation",0.0001999600079984
+"Heterozygosity differs among chromosomes","F test, linear mixed model",0.00164044539196447
+"Heterozygosity differs by origin","one-way ANOVA",1.4378259545281e-18
+"Share above 5% differs among WACCI varieties","Fisher exact",0.571695916134988

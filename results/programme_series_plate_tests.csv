@@ -1,0 +1,8 @@
+comparison,counts,units,p
+"mixtures, CK against CZ","{'CK': '115/179', 'CZ': '45/139'}",118,9.999000099990002e-05
+"mixtures, series 14 and 15 against 16 to 19","{'series 14 and 15': '46/144', 'series 16 to 19': '114/174'}",118,9.999000099990002e-05
+"heterozygous, CK15 against CK16 to CK19","8/15, 216/2033",,5.906006460372286e-05
+"heterozygous, CK15 against CZ14 and CZ15","8/15, 197/507",,0.28977253537002035
+"mixtures, CK15 against CK16 to CK19",1/5,,0.055746647788387116
+"mixtures, CK15 against CZ14 and CZ15",,,1.0
+"adjacent wells with heterozygous WACCI lines, permutation within plates","observed 10, expected 7.0",,0.1541845815418458

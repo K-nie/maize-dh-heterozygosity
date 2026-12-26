@@ -1,0 +1,9 @@
+group,cross,mixture,not resolved,lines,mixture_share,low,high
+Family alleles only,17,23,23,63,0.575,0.4089,0.7296
+IITA lines,79,79,97,255,0.5,0.4195,0.5805
+Non-family alleles,39,47,16,102,0.5465,0.4355,0.6542
+"Non-family alleles, history not resolved",13,17,12,42,0.5667,0.3743,0.7454
+Not tested,88,47,46,181,0.3481,0.2683,0.4349
+Unclear,1,26,6,33,0.963,0.8103,0.9991
+WACCI lines,2,17,4,23,0.8947,0.6686,0.987
+All CIMMYT lines,158,160,103,421,0.5031,0.4468,0.5594

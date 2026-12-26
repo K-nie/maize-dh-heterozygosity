@@ -1,0 +1,6 @@
+measure,value,low,high,p
+"heterozygous lines, WACCI",0.15333,0.09975,0.22114,
+"heterozygous lines, CIMMYT",0.16477,0.15058,0.17974,
+"mixtures among resolved lines, WACCI against CIMMYT, Fisher exact test",0.89474,0.66862,0.98699,0.00068
+"heterozygous lines, IITA",0.17502,0.15583,0.19552,
+"mixtures among resolved lines, IITA against CIMMYT, Fisher exact test",0.5,0.41952,0.58048,1.0

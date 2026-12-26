@@ -1,0 +1,6 @@
+"comparison","n","groups","df_among","df_within","among_pct","within_pct","p"
+"four sets",727,4,3,723,7.79,92.21,0.001
+"three line sets",423,3,2,420,5.01,94.99,0.001
+"landrace accessions",304,31,30,273,33.43,66.57,0.001
+"WACCI varieties by recorded label",127,5,4,122,6.15,93.85,0.001
+"WACCI varieties by marker group",127,5,4,122,9.71,90.29,0.001

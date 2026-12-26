@@ -1,0 +1,13 @@
+group,class,size,mean,low,high
+cross,below -1,161,0.6708,0.5734,0.7636
+cross,-1 to 0,514,0.7412,0.6287,0.8334
+cross,0 to 1,499,0.7776,0.677,0.8614
+cross,above 1,157,0.8535,0.7746,0.9386
+mixture,below -1,389,0.3188,0.2132,0.4251
+mixture,-1 to 0,937,0.4621,0.3303,0.5883
+mixture,0 to 1,925,0.5827,0.4601,0.6969
+mixture,above 1,306,0.7092,0.6139,0.8039
+not resolved,below -1,248,0.4153,0.2691,0.557
+not resolved,-1 to 0,697,0.5524,0.4289,0.6822
+not resolved,0 to 1,755,0.6437,0.5358,0.7559
+not resolved,above 1,233,0.7811,0.6639,0.8878

@@ -1,0 +1,8 @@
+group,lines,median_log2_ratio,p
+homozygous lines compared with other families,2000,0.009028675063840308,
+cross,58,0.02807522351319701,0.27668345693914365
+mixture,44,0.9675589866027747,1.1368683772161603e-13
+not resolved,42,0.31410421859302207,5.706647243641783e-07
+"mixture against cross, Mann-Whitney",102,0.9394837630895777,1.7774781210781143e-15
+"history not resolved, family-free class mixture",17,0.7536403932555882,
+"history not resolved, family-free class cross",13,0.1313690716059911,0.00043884884965196975

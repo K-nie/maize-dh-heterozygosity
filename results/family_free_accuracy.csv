@@ -1,0 +1,16 @@
+set,simulated_as,n,share_clear,right_clear
+CIMMYT,unselfed cross,375,0.8293,1.0
+CIMMYT,mixture,1500,0.848,0.9536
+CIMMYT,backcross,375,0.888,0.997
+CIMMYT,one selfing,375,0.9413,1.0
+CIMMYT,two selfings,375,0.9893,1.0
+WACCI,unselfed cross,375,0.8267,0.9742
+WACCI,mixture,1500,0.9233,0.9856
+WACCI,backcross,375,0.768,0.9792
+WACCI,one selfing,375,0.9813,1.0
+WACCI,two selfings,375,1.0,1.0
+IITA,unselfed cross,375,0.7547,0.9929
+IITA,mixture,1500,0.8687,0.9831
+IITA,backcross,375,0.8587,0.9938
+IITA,one selfing,375,0.9547,1.0
+IITA,two selfings,375,0.992,1.0

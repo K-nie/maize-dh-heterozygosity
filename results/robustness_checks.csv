@@ -1,0 +1,33 @@
+check,n,value
+"Non-family alleles, all tested lines",240,0.6
+"95% interval, lines resampled by family, lower",240,0.49791
+"95% interval, lines resampled by family, upper",240,0.69531
+Lines above 7.5% heterozygosity,207,0.66184
+Lines above 10% heterozygosity,178,0.69663
+Lines above 15% heterozygosity,137,0.77372
+Lines above 20% heterozygosity,103,0.8835
+Weighted to the heterozygosity of all 421 lines,421,0.6278
+Lowest possible share,421,0.34204
+Highest possible share,421,0.85036
+"Median heterozygosity, tested lines",240,0.17094
+"Median heterozygosity, lines not tested",181,0.21356
+"Mann-Whitney p, tested against not tested",421,0.00482
+"Origin differs among series, permutation p",240,0.002
+Pairs in the same series,46,0.73913
+Expected by chance,46,0.26061
+Permutation p,46,0.0001
+One pair for each own family,30,0.72778
+One pair for each source family,26,0.75513
+Without series CK16,30,0.73333
+Without series CK17,41,0.80488
+Without series CK18,45,0.75556
+Without series CK19,31,0.67742
+Without series CZ15,37,0.7027
+"Mean rank of the source family by line number (0 closest, 1 farthest)",34,0.38445
+"Permutation p, closeness",34,0.0109
+"Mean distance, own and source family",46,0.36979
+"Mean distance, all family pairs",1431,0.38373
+Within-family cross: above the 5% limit,1000,0.008
+Cross with a line of another family: above the 5% limit,1000,0.998
+The same after one selfing: above the 5% limit,1000,0.998
+"Within-family cross, parents left out: above the 5% limit",20000,0.0319

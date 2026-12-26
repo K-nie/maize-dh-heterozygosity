@@ -1,0 +1,19 @@
+question,test,p,p_holm,p_BH
+"Share above 5% differs among CIMMYT, WACCI and IITA",chi-square,0.626757425533436,1.0,0.626757425533436
+Heterozygosity distribution differs among the three sets,Kruskal-Wallis,2.6972099227735496e-185,4.85497786099239e-184,4.85497786099239e-184
+Share above 5% differs among CIMMYT series,"likelihood-ratio test, logistic mixed model",1.3604295546340199e-11,2.04064433195103e-10,6.12193299585309e-11
+Heterozygous CIMMYT lines cluster in batches of 25,permutation,0.0001999600079984,0.0019996000799839997,0.0003999200159968
+Heterozygosity differs among chromosomes,"F test, linear mixed model",0.0016404453919644,0.0131235631357152,0.002684365186850836
+Heterozygosity differs by origin,one-way ANOVA,1.4378259545281e-18,2.4443041226977702e-17,1.2940433590752901e-17
+Share above 5% differs among WACCI varieties,Fisher exact,0.571695916134988,1.0,0.6053250876723403
+Origin differs among CIMMYT series,"permutation, chi-square statistic",0.002,0.0139993000349979,0.0027692307692307695
+Own and source families share a series,permutation,0.0001,0.0012998700129987003,0.00022500000000000002
+Source family is close in line number within a series,permutation,0.0109,0.0436,0.01308
+Tested and untested lines differ in heterozygosity,Mann-Whitney,0.00482,0.024099999999999996,0.006197142857142857
+Share of unequal mixtures differs between CKDHL and CZDHL,"permutation, families kept together",0.0019999000049997,0.0139993000349979,0.0027692307692307695
+Detection of non-family alleles depends on read counts more in mixtures than in crosses,Mann-Whitney,1.7774781210781143e-15,2.843964993724983e-14,1.0664868726468686e-14
+"Share of mixtures differs between CKDHL and CZDHL, family-free classification","permutation, blocks of 100 line numbers",9.999000099990002e-05,0.0012998700129987003,0.00022500000000000002
+Share of mixtures differs between series 14 to 15 and 16 to 19,"permutation, blocks of 100 line numbers",9.999000099990002e-05,0.0012998700129987003,0.00022500000000000002
+Share above 5% differs between CK15 and later CK series,Fisher exact,5.906006460372286e-05,0.00082684090445212,0.00021261623257340227
+Share of mixtures differs between WACCI and CIMMYT,Fisher exact,0.00068,0.0061200000000000004,0.001224
+Heterozygous WACCI lines occupy adjacent wells,permutation within plates,0.1541845815418458,0.46255374462553744,0.17345765423457654

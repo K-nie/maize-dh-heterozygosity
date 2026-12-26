@@ -1,0 +1,26 @@
+data,shared_sources,history,pairs,median_sharing,q95_sharing,pairs_above_80pct,lowest_of_20_runs
+observed,,,3823,0.2985,0.647,0.0052,
+simulated,independent,no selfing,3870,0.3355,0.5378,0.0032,0.0013
+simulated,independent,one selfing,3865,0.2519,0.4426,0.0005,0.0
+simulated,independent,two selfings,3854,0.2094,0.3968,0.0002,0.0
+simulated,independent,unequal mixture,3792,0.2234,0.452,0.0012,0.0003
+simulated,1,no selfing,3699,1.0,1.0,0.9999,0.9989
+simulated,1,one selfing,3650,0.8271,0.9594,0.5901,0.526
+simulated,1,two selfings,3660,0.7084,0.8951,0.2301,0.151
+simulated,1,unequal mixture,3713,0.8328,1.0,0.5503,0.5127
+simulated,2,no selfing,3826,0.5833,1.0,0.4931,0.4698
+simulated,2,one selfing,3808,0.4496,0.9376,0.2923,0.2497
+simulated,2,two selfings,3723,0.3532,0.8557,0.1077,0.081
+simulated,2,unequal mixture,3743,0.3501,1.0,0.2687,0.2493
+simulated,3,no selfing,3803,0.4266,1.0,0.3265,0.2994
+simulated,3,one selfing,3805,0.3246,0.9166,0.1895,0.1603
+simulated,3,two selfings,3806,0.262,0.8191,0.064,0.0482
+simulated,3,unequal mixture,3741,0.2769,1.0,0.1774,0.1599
+simulated,5,no selfing,3847,0.3645,1.0,0.1971,0.1744
+simulated,5,one selfing,3833,0.2824,0.8833,0.1132,0.0901
+simulated,5,two selfings,3822,0.2479,0.7881,0.0433,0.0294
+simulated,5,unequal mixture,3752,0.2494,0.998,0.1076,0.0955
+simulated,8,no selfing,3856,0.3466,1.0,0.1225,0.1137
+simulated,8,one selfing,3842,0.2706,0.8522,0.0742,0.0608
+simulated,8,two selfings,3824,0.2294,0.7316,0.0265,0.0151
+simulated,8,unequal mixture,3781,0.2456,0.8852,0.0671,0.0568
