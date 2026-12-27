@@ -22,5 +22,7 @@
 | alphasimr_selection.csv, alphasimr_rates.csv, selection_observed_causes.csv, selection_gain_summary.csv | Simulated selection |
 | family_free_calls.csv, family_free_summary.csv, family_free_accuracy.csv | Crosses and mixtures classified without family information |
 | read_count_test.csv, read_count_by_line.csv, read_count_detection.csv | Detection of alleles and marker read counts |
+| second_genome_source.csv, second_genome_estimate.csv, second_genome_by_line.csv | Origin of the second genome, inferred without family information |
+| line_evidence_summary.csv, line_evidence.csv | Homozygous source segments and read count dependence within single lines |
 | source_line_other_SNPs.csv | Source lines at SNPs not used in the search |
 | mixture_by_series.csv, programme_series_plate_tests.csv, wacci_intervals.csv | Series, programmes, plates and confidence intervals |

@@ -1,0 +1,11 @@
+data,history,lines,homozygous_segment,read_count_dependence
+observed,backcross to own family,11,0,3.0
+observed,"cross, one selfing",28,25,4.0
+observed,"cross, two selfings",6,6,1.0
+observed,not resolved,42,11,26.0
+observed,unequal mixture,44,1,44.0
+observed,unselfed cross or equal mixture,13,1,6.0
+simulated,mixture,500,1,
+simulated,one selfing,500,495,
+simulated,two selfings,500,500,
+simulated,unselfed cross,500,0,

@@ -1,7 +1,7 @@
 {
   "title": "Data and code: heterozygosity in tropical maize doubled haploid lines",
   "upload_type": "dataset",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "<p>Genotypes, result tables and code for the study \"Heterozygous doubled haploid lines of tropical maize show genomic signatures of crosses and DNA mixtures\". The study compares 2,555 doubled haploid lines of CIMMYT, 150 doubled haploid lines of the West Africa Centre for Crop Improvement, 1,457 inbred lines of IITA and 304 African landrace plants genotyped with 2,065 shared DArTag SNPs. The deposit holds the input genotypes, the scripts for the family test, source tracing, classification of crosses and DNA mixtures, population statistics and simulated selection, and all result tables.</p><p>The code is released under the MIT licence. The WACCI genotypes and the result tables are released under CC BY 4.0. The genotypes of CIMMYT, IITA and the landraces keep the terms of their original records.</p>",
   "creators": [
     {

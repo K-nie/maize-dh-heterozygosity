@@ -1,0 +1,6 @@
+measure,value,low,high
+"rate of unrelated result, lines with non-family alleles",0.8333,,
+"rate of unrelated result, lines with family alleles only",0.1905,,
+"rate of unrelated result, lines not tested",0.5746,,
+"estimated share with non-family alleles, lines not tested",0.5975,0.4474,0.7316
+"agreement with the family test, 133 of 146 lines",0.911,,

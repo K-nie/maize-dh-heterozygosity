@@ -30,6 +30,7 @@ Run every script from the repository root, in this order.
 | `python code/heterozygosity_history.py input results` | Source lines, history of heterozygous lines, shared sources | exact_source_lines.csv, exact_source_split.csv, line_history.csv, shared_sources.csv |
 | `Rscript code/parent_search.R input results` | Parent search with sequoia | parent_search.csv |
 | `python code/cross_or_mixture.py input results` | Crosses and mixtures without family information, read counts, series and plates | family_free_calls.csv, family_free_summary.csv, read_count_test.csv, mixture_by_series.csv, programme_series_plate_tests.csv, wacci_intervals.csv |
+| `python code/origin_evidence.py input results` | Origin of the second genome in lines without a testable family, evidence within single lines | second_genome_source.csv, second_genome_estimate.csv, line_evidence_summary.csv |
 | `python code/formula_checks.py input results` | Gene diversity, error of the family test with both parents left out, check of the equations | diversity.csv |
 | `Rscript code/group_tests.R input results` | Mixed models, ANOVA, AMOVA, FST | group_tests.csv |
 | `python code/test_table.py results` | Correction for multiple testing | multiple_tests.csv |
@@ -59,7 +60,7 @@ Code: MIT licence (`LICENSE`). Data and result tables: Creative Commons Attribut
 
 ## Citation
 
-Narh-Madey B, Abu P, Ehemba GL, Ankamah-Yeboah T, Ofori Appiah P, Kwakye CF, Danso BA, Amegashie A, Mensah PFA, Nelimor C. Data and code: heterozygosity in tropical maize doubled haploid lines. Version 1.0.0. Zenodo. 2026. https://doi.org/10.5281/zenodo.25670804
+Narh-Madey B, Abu P, Ehemba GL, Ankamah-Yeboah T, Ofori Appiah P, Kwakye CF, Danso BA, Amegashie A, Mensah PFA, Nelimor C. Data and code: heterozygosity in tropical maize doubled haploid lines. Version 1.1.0. Zenodo. 2026. https://doi.org/10.5281/zenodo.25670803
 
 ## Contact
 
